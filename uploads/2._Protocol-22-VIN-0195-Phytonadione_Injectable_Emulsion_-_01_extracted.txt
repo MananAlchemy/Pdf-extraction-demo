@@ -1,0 +1,2980 @@
+--- Page 1 ---
+Confidential   
+ 
+ 
+ 
+PROJECT NO.: 22-VIN-0195 
+ 
+PROTOCOL  
+ 
+A Randomized, Open Label, Balanced, Single -Dose, Two-Treatment , Two-Sequence, Four -
+Period, Full Replicate, Crossover, Bioequivalence Study of  Single Subcutaneous Dose of 
+Phytonadione Injectable Emulsion, USP 1 0 mg/ mL  (1 mL)  manufactured by Amneal 
+Pharmaceuticals Pvt. Ltd., India  with Vitamin K1 Injection ( Phytonadione Injectable Emulsion, 
+USP 10 mg/mL ) of Hospira , Inc., Lake Forest, IL 60045 USA in Normal, Healthy, Adult, 
+Human Subjects under Fasting Conditions.  
+ 
+Submission:  USFDA  
+ 
+Version No.  : 01   
+Date  : 27 Jul 2022  
+Superseded Version No.  : NA 
+Date  : NA 
+ 
+ 
+PRINCIPAL INVESTIGATOR  SPONSOR  
+Dr. Alpesh  Rajput,  
+MBBS  
+Site Address:  
+Veeda Clinical Research Ltd.  
+Shivalik Plaza -A, Near I.I.M., Ambawadi  
+Ahmedabad – 380 015, India.  
+Phone: +91 -79-67773000  
+E-mail: Alpesh.R2238@veedacr.com   Amneal EU, Limited  
+Cahir Road, Cashel,  
+Co. Tipperary, E25 XD51,  
+Ireland  
+Tel: +353 62 27000  
+ 
+ 
+ 
+ 
+Registered Office:  
+Veeda  Clinical Research Ltd  
+Shivalik Plaza, Near I.I.M., Ambawadi,  
+Ahmedabad – 380 015, India
+
+--- Page 2 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 2 of 59  
+ 
+1.0  INVESTIGATORS’ DECLARATION , QA REVIEW  AND SPONSOR’S 
+APPROVAL  
+1.1 INVESTIGATORS’ DECLARATION  
+ 
+I, the undersigned, have read and understood this protocol and hereby  
+ 
+ Agree to conduct the study in accordance with this protocol and to comply with 
+all the requirements regarding the obligations of investigators and all other 
+pertinent requirements of the ICMR guidelines  for National Ethical Guidelines 
+for Biomedical and Health Research Involving Human Participants - 2017 , ICH 
+E6 (R2) 'Guidance on Good Clinical Practice', Declaration of Helsinki (Brazil, 
+October 2013),  CDSCO guideline, New Drugs and Clinical Trials Rules, 2019 , 
+related USFDA guideline and with procedures oriented to Good Laboratory 
+Practice (OECD and Schedule L -I of D & C Rule 1945).  
+ 
+ Agree to comply with all relevant SOPs required for the conduct of this study.   
+ 
+ Agree t o ensure that all associates assisting in the conduct of this study are 
+informed regarding their obligations.  
+ 
+ 
+ 
+ 
+ 
+______________________________  
+Dr. Alpesh Rajput  
+MBBS  
+Principal Investigator     
+Date__________________  
+Site Address:  
+Veeda  Clinical Research Ltd.,  
+2nd, 3rd & 4th Floor  
+Shivalik Plaza -A, Near I.I.M., Ambawadi  
+Ahmedabad – 380 015, India.  
+Phone: +91 -79-67773000  
+E-mail: Alpesh.R2238@veedacr.com
+
+--- Page 3 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 3 of 59  
+ 
+1.2 QUALITY ASSURANCE SIGNATURE  
+The contents of the protocol were reviewed for compliance with the applicable VIN 
+SOPs, pertinent requirements of the Declaration of Helsinki (Brazil, October 2013), 
+pertinent requirements of the ICMR guidelines for National Ethical Guidelines for 
+Biomedi cal and Health Research Involving Human Participants - 2017 , New Drugs and 
+Clinical Trials Rules, 2019 , ICH E6 (R2) 'Guidance on Good Clinical Practice', CDSCO 
+guideline, related USFDA guidelines and with procedures oriented to Good Laboratory 
+Practice (OEC D and Schedule L -I of D & C Rule 1945).  
+ 
+ 
+ 
+ 
+ 
+ 
+____________________________                           Date: _________________  
+Ms. Amee Kanuga  
+Head -Quality Assurance  
+Veeda Clinical Research Ltd.  
+Phone: +91 79 67773000 ,  
+Email: Amee.Kanuga@veedacr.com
+
+--- Page 4 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 4 of 59  
+ 
+1.3 SPONSOR’S APPROVAL  
+ 
+We, on behalf of Amneal EU, Limited have read, understood and approve this protocol. 
+We agree to comply with all requirements regarding the obligations of sponsor and all 
+other pertinent requirements of ICMR Guidelines for National Ethical Guidelines for 
+Biomedical and Health Research Involving Human Participants - 2017  & the ICH E6 
+(R2) 'Guidance on Good Clinical Practice and Declaration of Helsinki (Brazil, October 
+2013)', CDSCO guideline, New Drugs and Clinical Trials Rules, 2019 , USFDA 
+guidelines and procedures oriented to Good Laboratory Practice (OECD and Schedule 
+L-I of D & C Rules 19 45). 
+ 
+ 
+ 
+ 
+_________________________________  
+Dr. Ilesh Changela  
+Representative, Global Clinical Affairs to:  
+Amneal EU, Limited  
+Tel. (O) +91 -79-67778300 Ext - 9011  
+Fax: + 91 -79-26778315  
+Email: ilesh@amnealindia.com    
+ 
+Date:____________________  
+ 
+ 
+_________________________________  
+Ms. Janie M. Gwinn,  
+Regulatory Affairs Representative to,  
+Amneal EU, Limited  
+Phone: 001.631.310.7392  
+Fax: 001.646.351.0286  
+Email: Janie.Gwinn@amneal.com   
+ 
+Date: ___________________
+
+--- Page 5 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 5 of 59  
+ 
+ 2.0 SYNOPSIS  
+ 
+Study  Design1: 
+ A Randomized, Open Label, Balanced, Single -Dose, Two-Treatment, 
+Two-Sequence, Four -Period, Full replicate ,  Crossover  Bioequivalence  
+Study in Normal, Healthy, Adult, human subjects  under fasting 
+Conditions.  
+Objectives and 
+Purpose:  
+ Primary Objective: To compare and evaluate the rate and extent of 
+absorption of test product with reference product after a single dose in 
+Normal, Healthy, Adult, Human subjects under fasting condition s. 
+ 
+Secondary Objective: To monitor the safety and tolerability of study 
+subjects . 
+Finished Product:  
+ Test Product (T): Phytonadione Injectable Emulsion, USP 1 0 mg/ mL  
+(1 mL) Manufactured by Amneal Pharmaceuticals Pvt. Ltd., India . 
+Reference Product (R):  Vitamin K1 Injection ( Phytonadione Injectable 
+Emulsion , USP 10 mg/mL ) Distributed by  Hospira, Inc., Lake Forest, 
+IL 60045 USA  
+Dose  &  Mode of 
+Administration : Single Subcutaneous dose of 10 mg/mL of Phytonadione [either test 
+product (T) or reference product (R)] , will be administered at schedule 
+dosing time in supine posture at ambient temperature under sodium 
+vapor lamp to each subject as per randomization schedule in each study 
+period.  
+ 
+For  Mode of Administration refer section 11.2.  
+Number of 
+subjects:  60 normal,  healthy, adult, human subjects will be enrolled in th is study.   
+ 
+If required, the study will be conducted in groups, then statistical model 
+will be applied as per section 17.2.1.  
+Fasting Criteria  Pre-dose - At least 10 hours before schedule time of dosing  
+Post-dose - 04 hours  
+ 
+Further meals will be provided to subjects at appropriate times during 
+their housing period  (as per section 12.2) . 
+Water restriction  Not Applicable . 
+Posture restriction  04 hours post -dose in supine posture  
+Duration of 
+treatment:  Duration of the study will be at least 50 days from the day of admission 
+in first period till end of the study.  
+ 
+On entering the study, subjects will be housed in clinic of Veeda 
+Clinical Research Ltd. at least  60 hours (Day -3) prior to scheduled
+
+--- Page 6 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 6 of 59  
+ 
+dosing t ime and continued to be housed in the facility till 96.00 hours 
+post-dose blood sample collection in each study period.  
+ 
+A gap of at least 14 days will be kept between each dosing period.  
+Blood Collection 
+times:  A total of 27 blood samples will be collected during each study period .  
+ 
+Pre-dose blood samples of 4.0 mL will be collected at -48.00, -42.00, -
+36.00, -30.00, -24.00, -18.00, -12.00, -6.00 hours and 0.00 (Pre-dose 
+blood sample will be collect ed within 5 minutes prior to dosing ) hours 
+before  schedule dosing time.  
+ 
+Post-dose blood samples of 4.0 mL each will be drawn at  0.25,  1.00, 
+2.00, 4.00, 6.00, 8.00, 10.00, 12.00, 14.00, 16.00, 18.00, 20.00, 24.00, 
+28.00, 36.00, 48.00, 72.00 and 96.00 hours after dosing in each study 
+period.  
+ 
+All blood samples will be collected under sodium vapor lamp. The 
+blood samples will be collected in pre -labeled vacutainer containing 
+K3EDTA as anticoagulant. Blood sample collected will be placed on 
+wet ice bath (below 10°C) from point of collection and t hroughout 
+sample processing up to storage of plasma.  
+Total Blood loss  Total volume of blood loss in  this study will not exceed 485.8  mL for 
+male and 493.8  mL for female  subject.  
+Drug Analysis:  Drug assays will be performed at the Bioanalytical Research 
+department of Veeda Clinical Research Ltd.   Phytonadione (both E 
+isomer (trans -configuration) and Z isomer (cis -configuration)) in 
+plasma will be quantified using a validated analytical method under 
+sodium vapor lamp.  
+Pharmacokinetic 
+and Statistical 
+method:  Employing the estimated concentration time profiles of Phytonadione 
+[both E isomer (trans -configuration) and Z isomer (cis -configuration)], 
+the baseline concentration (Average of -48.00, -42.00, -36.00, -30.00, -
+24.00, -18.00, -12.00, -6.00 and 0.0 0 hour concentrations) will be 
+estimated. If the baseline levels are stable at -24.00 hours, then baseline 
+correction for -24.00 hours will be used rather than -48.00 hours.  
+ 
+Regression analysis over -24.00 to 0.00 hour pre -dose concentration 
+will be carri ed out using PROC REG in SAS® Software, Version 9.4 or 
+higher.  
+ 
+Model statement of PROC REG will include fixed effect of time.
+
+--- Page 7 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 7 of 59  
+ 
+If 90% CI for time factor (slope parameter) includes zero, it will be 
+claimed that the baseline levels are stable at -24.00 hou rs and baseline 
+correction for -24.00 hours to 0.00 hour pre -dose concentration will be 
+used for further pharmacokinetic evaluation.  
+ 
+If 90% CI for time factor (slope parameter) does not include zero, it will 
+be claimed that the baseline levels are not sta ble at -24.00 hours and 
+baseline correction for -48.00 hours to 0.00 hour pre -dose concentration 
+will be used for further pharmacokinetic evaluation.  
+ 
+Note: Assessment to check if baseline levels are stable or not will be 
+conducted separately for E isomer (trans -configuration) and Z isomer 
+(cis-configuration) and will be applied for respective analyte separately.  
+ 
+Incase baseline is found to be stable for any Period(s), baseline 
+correction will be conducted as described above from -24.00 hours to 
+0.00 hour pre-dose concentration for that specific Period(s).  
+ 
+Incase for any of the study Period(s) baseline values are not found to be 
+stable, baseline correction will be conducted from -48.00 hours to 0.00 
+hour pre -dose concentration for that specific Period(s).  
+ 
+The mean of the pre -dose phytonadione levels should be used for the 
+baseline adjustment of 0.00 hour and all the post -dose levels. The 
+adjustment is to be performed by subtracting the mean of the pre -dose 
+phytonadione  [for both E isomer (trans -configuration) and Z isomer 
+(cis-configuration)] levels from each post dose plasma concentration 
+(including pre -dose at 0.00 hr) prior to the calculation of the 
+pharmacokinetic parameters. Baseline concentrations should be 
+determ ined for each dosing period, and baseline corrections should be 
+period specific. If a negative plasma concentration value results after 
+baseline correction, this should be set to 0 prior to calculating the 
+baseline -corrected AUC and C max. 
+ 
+Using baseline -corrected and uncorrected concentrations, the following 
+parameters will be determined:  
+ 
+For E isomer (trans -configuration) and Z isomer (cis -configuration):  
+ 
+Primary variables: C max, AUC 0-t and AUC 0- 
+ 
+Secondary variable: T max, t1/2, Kel, AUC_%Extrap_obs, R2_adjusted .
+
+--- Page 8 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 8 of 59  
+ 
+Descriptive statistics (No. of observation (N), mean, standard deviation, 
+coefficient of variation, minimum, median, geometric mean and 
+maximum) will be computed for the above mentioned pharmacokinetic 
+parameters ( Baseline -uncorrected and Baseline -corrected data ) for the 
+test and reference product for Phytonadione [E isomer (trans -
+configuration)] and Phytonadione [Z isomer (cis -configuration)].  
+ 
+Within -subject standard deviation of reference formulation, termed as 
+SWR, will be evaluated using PROC MIXED in SAS® for ln -
+transformed pharmacokinetic parameters of C max AUC 0-t  and AUC 0- 
+for Baseline -uncorrected and Baseline -corrected  Phytonadione [E 
+isomer (trans -configuration) and Z isomer (cis -configuration)].  
+ 
+If SWR < 0.294 for any of the primary pharmacokinetic parameters C max  
+AUC 0-t and  AUC 0- of Baseline -uncorrected and Baseline -corrected 
+Phytonadione [E isomer (trans -configuration) and Z isomer (cis -
+configuration)] usual average bioequivalence approach will be used and 
+ln-transformed pharmacokinetic parameters C max  AUC 0-t and  AUC 0- 
+will be analyzed by PROC MIXED and 90% confidence intervals of the 
+geometric least square mean ratio (T/R) will be ca lculated by the t -test 
+approach (two -one sided).  
+ 
+If SWR ≥ 0.294 for any of the primary pharmacokinetic parameters C max 
+AUC 0-t and AUC 0- of Baseline -uncorrected and Baseline -corrected 
+Phytonadione [E isomer (trans -configuration) and Z isomer (cis -
+configuration)], reference – scaled average bioequivalence approach 
+will be applied and a 95% upper confidence bound for (µ T - µR)2 - 
+θ*S2WR will be calculated, where µ T and  µR are mean of test and 
+reference formulations on ln -transformed scale, respectively, and θ = 
+(ln(1.25)/σ W0)2 (Scaled average BE limit); where σ W0 = 0.25 (regulatory 
+limit). Moreover, the geometric mean ratio (T/R) will be calculated for 
+the primary pharmacokinetic parameters C max AUC 0-t and AUC 0- of 
+Baseline -uncorrected and Baseline -corrected Phytonadione [E isomer 
+(trans -configuration) and Z isomer (cis -configuration)].  
+ 
+Note:  The pharmacokinetics and statistical data of baseline corrected 
+Phytonadione [Z isomer (cis -configuration)]  along with indivi dual and 
+mean concentrations, individual and mean pharmacokinetic parameters 
+and Geometric means and ratios of means will be submitted as 
+supportive evidence of comparable therapeutic outcome, but will not be 
+considered for bioequivalence conclusion. The p harmacokinetics and
+
+--- Page 9 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 9 of 59  
+ 
+  statistical data of baseline uncorrected Phytonadione [E isomer (trans -
+configuration) and Z isomer (cis -configuration)] will be submitted as 
+supportive evidence, but will not be considered for bioequivalence 
+conclusion.  
+Bioequivalence 
+Criteria:  For baseline corrected Phytonadione [E isomer (trans -configuration)], 
+the bioequivalence will be concluded based on within -subject standard 
+deviation of reference formulation,  termed as S WR for C max, AUC 0-t and  
+AUC 0-.  
+ 
+Reference – Scale  Average Bioequivalence Approach:  
+ 
+When S WR ≥ 0.294 for any of the baseline corrected primary 
+pharmacokinetic parameters  (Cmax, AUC 0-t and AUC 0-) of  
+Phytonadione [E isomer (trans -configuration)] , below mentioned both 
+the criteria must be satisfied:  
+ 
+ The 95% upper confidence bound for (μ T- μR)2/S2WR 
+determined must be ≤ θ, or equivalently, a 95% upper 
+confidence bound for (μ T- μR)2- θ*S2WR must be ≤ 0 (four 
+significant figures); and the point estimate (test/reference 
+geometric mean ratio) must fall within [0.8000, 1.2500].  
+ 
+Conventional Average Bioequivalence Approach:  
+ 
+When S WR < 0.294 for any of the baseline corrected primary 
+pharmacokinetic parameters  (Cmax, AUC 0-t and AUC 0-) of  
+Phytonadione [E isomer (trans -configuration)] , 90% confidence 
+interval for  the geometric least square means ratio (T/R) of that 
+parameter must be fall within the acceptance range of 80.00% to 
+125.00%.
+
+--- Page 10 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 10 of 59  
+ 
+3.0 TABLE OF CONTENTS  
+ 
+PROTOCOL  ................................ ................................ ................................ .............................  1 
+1.0  INVESTIGATORS’ DECLA RATION, QA REVIEW AN D SPONSOR’S 
+APPROVAL  ................................ ................................ ................................ ...............  2 
+1.1 INVESTIGATORS’  DECLARATION  ................................ ................................ ........  2 
+1.2 QUALITY  ASSURANCE  SIGNATURE  ................................ ................................ .... 3 
+1.3 SPONSOR’S APPROVAL  ................................ ................................ ..........................  4 
+2.0 SYNOPSIS  ................................ ................................ ................................ ......................  5 
+3.0 TABLE OF CONTENTS  ................................ ................................ .............................  10 
+4.0 LIST OF ABBREVIATION S ................................ ................................ ......................  14 
+5.0 INVESTIGATORS AND ST UDY ADMINISTRATIVE S TRUCTURE  ................  16 
+5.1 CLINICAL RESEARCH , BIOANALYTICAL SERVICES , PHARMACOKINETICS & 
+BIOSTATISTICS SERVICES AND QUALITY ASSURANCE SERVICES  ................................  16 
+5.2 CLINICAL LABORATORY SERVICES  ................................ ................................ .............  17 
+5.3 RADIOLOGICAL SERVICES  ................................ ................................ ...........................  17 
+5.4 EMERGENCY CARE HOSPITAL  ................................ ................................ .....................  17 
+5.5 MEDICAL EXPERTS ................................ ................................ ................................ ...... 17 
+6.0 BACKGROUND INFORMATI ON2 ................................ ................................ ..........  18 
+6.1 INTRODUCTION ................................ ................................ ................................ ............  18 
+6.2 CLINICAL PHARMACOLOGY1 ................................ ................................ .......................  18 
+6.3 PHARMACOKINETICS  ................................ ................................ ................................ ... 19 
+6.4 ADVERSE REACTIONS  ................................ ................................ ................................ . 19 
+6.5 INDICATIONS AND USAGE  ................................ ................................ ............................  20 
+6.6 DOSAGE AND ADMINISTRA TION  ................................ ................................ ..................  20 
+6.7 CONTRAINDICATIONS  ................................ ................................ ................................ .. 22 
+6.8 WARNINGS AND PRECAUTIONS  ................................ ................................ ...................  22 
+6.10 DRUG INTERACTIONS  ................................ ................................ ................................ .. 23 
+6.11 USE  IN SPECIFIC  POPULATION S ................................ ................................ .........  24 
+6.12 OVERDOSAGE  ................................ ................................ ................................ .........  24 
+7.0 OBJECTIVES AND PURPO SE ................................ ................................ .................  24 
+8.0 STUDY DESIGN  ................................ ................................ ................................ ..........  24
+
+--- Page 11 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 11 of 59  
+ 
+8.1 NUMBER OF SUBJECTS  ................................ ................................ ................................  25 
+8.2 RANDOMIZATION METHOD  ................................ ................................ .........................  26 
+8.3 BLINDING  ................................ ................................ ................................ ....................  26 
+8.4 DURATION OF STUDY  ................................ ................................ ................................ .. 26 
+8.5 WASHOUT PERIOD1................................ ................................ ................................ ...... 26 
+8.6 STUDY TERMINATION  ................................ ................................ ................................ . 26 
+9.0 INVESTIGATIONAL PROD UCTS (IPS)  ................................ ................................ . 27 
+9.1 PROCUREMENT , STORAGE AND ACCOUNTABILITY OF INVESTIGATIONAL PRODUCTS 
+(IPS) ................................ ................................ ................................ ............................  27 
+9.1.1  Receipt and storage of IPs  ................................ ................................ ....................  27 
+9.1.2  IP Accountability  ................................ ................................ ................................ .. 28 
+9.2 DISPENSING  ................................ ................................ ................................ .................  28 
+9.3 HANDLING OF UNUSED IPS ................................ ................................ .........................  29 
+9.4 MAINTENANCE OF RANDOMIZATION CODE AND DISPENSING RECORD  .......................  30 
+9.5 BREAKING RANDOMIZATION CODE ................................ ................................ .............  30 
+10.0 SELECTION AND WI THDRAWAL OF SUBJECTS  ................................ .............  30 
+10.1 INCLUSION CRITERIA  ................................ ................................ ................................ .. 30 
+10.2 EXCLUSION CRITERIA  ................................ ................................ ................................ . 31 
+10.3 WITHDRAWAL CRITERIA  ................................ ................................ .............................  32 
+11.0 SUBJECT TREATMENT  ................................ ................................ ...........................  33 
+11.1 HOUSING  ................................ ................................ ................................ .....................  33 
+11.2 DOSING  ................................ ................................ ................................ .......................  33 
+11.3 DOSING COMPLIANCE  ................................ ................................ ................................ . 33 
+11.4 SAMPLING SCHEDULE  ................................ ................................ ................................ . 33 
+11.5 SAMPLE COLLECTION ................................ ................................ ................................ .. 34 
+11.6 BLOOD VOLUME  ................................ ................................ ................................ .........  35 
+12.0 RESTRICTIONS  ................................ ................................ ................................ ..........  35 
+12.1 MEDICATION  ................................ ................................ ................................ ...............  35 
+12.2 DIET AND WATER  ................................ ................................ ................................ ....... 36
+
+--- Page 12 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 12 of 59  
+ 
+12.3 POSTURE  ................................ ................................ ................................ .....................  36 
+12.4 OTHERS  ................................ ................................ ................................ .......................  37 
+13.0 EFFICACY ASSESSMENT  ................................ ................................ ........................  38 
+14.0 SAFETY ASSESSMENT  ................................ ................................ .............................  38 
+14.1 ELIGIBILITY ASSESSMENTS  ................................ ................................ .........................  38 
+14.2 RECORDING VITAL SIGNS AND CLINICAL EXAMINATION  ................................ ............  38 
+14.3 HANDLING AND REPORTING OF AES ................................ ................................ ...........  40 
+14.4 SERIOUS ADVERSE EVENTS (SAE S) ................................ ................................ ............  41 
+14.5 FOLLOW -UP ................................ ................................ ................................ .................  42 
+14.6 CLASSIFICATION OF SEVERITY OF AE ................................ ................................ .........  42 
+14.7 CAUSALITY ASSESSMENT /ASSOCIATION WITH THE STUDY MEDICATION  ...................  42 
+15.0 SAMPLE PROCESSING AN D TRANSFER  ................................ ............................  43 
+16.0 BIOANALYTICA L PROCEDURES  ................................ ................................ .........  44 
+16.1 METHOD VALIDATION  ................................ ................................ ................................  44 
+16.2 ASSAY OF SAMPLES  ................................ ................................ ................................ .... 44 
+16.3 INCURRED STUDY SAMPLE ANALYSIS  ................................ ................................ ..........  45 
+17.0 PHARMACOKINE TICS AND STATISTICAL  ANALYSIS  ................................ .. 45 
+17.1 PHARMACOKINETIC PARAMETERS  ................................ ................................ ..............  46 
+17.2 STATISTICAL ANALYSIS  ................................ ................................ ..............................  49 
+17.2.1  Analysis of variance  ................................ ................................ .............................  49 
+17.2.2  Intra -subject Variability  ................................ ................................ .......................  51 
+17.2.3  Power  ................................ ................................ ................................ ....................  51 
+17.2.4  Ratio Analysis  ................................ ................................ ................................ ...... 51 
+17.2.5  90% Confidence Interval  ................................ ................................ ......................  51 
+17.2.6  Bioequivalence c riteria  ................................ ................................ .........................  52 
+17.2.7  Outlier detection method  ................................ ................................ ......................  52 
+17.2.8  Safety data  ................................ ................................ ................................ ............  55 
+18.0 PROTOCOL AMENDMENT  ................................ ................................ .....................  56 
+19.0 SOURCE DATA ACCESSIB ILITY  ................................ ................................ ...........  56 
+20.0 QUALITY CONTROL AND QUALITY ASSURANCE AU DITS  .........................  56 
+21.0 ETHICS  ................................ ................................ ................................ .........................  57
+
+--- Page 13 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 13 of 59  
+ 
+21.1 INDEPENDENT / INSTITUTIONAL ETHICS COMMITTEE  ................................ ..................  57 
+21.2 WRITTEN INFORMED CONSENT  ................................ ................................ ...................  57 
+21.3 SUBJECT PARTICIPATION FEE ................................ ................................ ......................  57 
+22.0 STUDY MONITORING  ................................ ................................ ..............................  57 
+23.0 DATA HANDLING AND RE CORD KEEPING  ................................ ......................  58 
+24.0 ARCHIVING  ................................ ................................ ................................ ................  58 
+25.0 INSURANCE POLICY  ................................ ................................ ................................  58 
+26.0 CONFIDENTIALITY OF D ATA  ................................ ................................ ...............  58 
+27.0 PUBLICATION POLICY  ................................ ................................ ...........................  58 
+28.0 REFERENCES  ................................ ................................ ................................ .............  59 
+29.0 LIST OF ANNEXURE  ................................ ................................ ................................ . 59
+
+--- Page 14 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 14 of 59  
+ 
+4.0 LIST OF ABBREVIATIONS  
+ 
+% : Percent  
+µL : Microlitre  
+0C : Degree Celsius  
+0F : Degree Fahrenheit  
+AGEP   Acute Generalized Exanthematous Pustulosis  
+AE/s : Adverse Event /s 
+ALP  : Alkaline Phosphatase  
+ALT  : Alanine Aminotransferase  
+AMP  : 5′-adenosine monophosphate  
+ANOVA  : Analysis of Variance  
+ASA  : aminosalicylic acid or  
+AST  : Aspartate Aminotransferase  
+ATP  : Adenosine triphosphate  
+AUC 8-48 : The area under the curve, from time 8 hrs to 48 hrs  
+AUC 0-t : Area under the curve from time ‘0’ to time of last measurable 
+concentration  
+CDSCO  : Central Drugs Standard Control Organization  
+Cmax : Peak Plasma Concentration  
+COA  : Certificate of Analysis  
+COVID 19  : Corona Virus Diseases 2019  
+CRP  : C-reactive Protein  
+CRF  : Case Report Form  
+CT  Computed Tomography  
+D & C  : Drug and Cosmetic  
+ECG  : Electrocardiogram  
+GCP  : Good Clinical Practice  
+gms : Gram  
+HbsAg  : Hepatitis B surface Antigen  
+HCV  : Hepatitis C Virus  
+hh:mm  : Hour: Minute  
+HIV : Human Immunodeficiency Virus  
+hr : Hour  
+ICD : Informed Consent Document  
+ICH : International Council for Harmonisation of Technical 
+Requirements for Pharmaceuticals for Human Use  
+ICMR  : Indian Council of Medical Research  
+IEC : Independent / Institutional Ethics Committee  
+IP : Investigational Product
+
+--- Page 15 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 15 of 59  
+ 
+IU : International Unit  
+K3EDTA  : Tri-potassium Ethylene Diamine Tetra -acetate  
+Kel : Elimination rate constant  
+Kgs : Kilograms  
+LDH  : Lactate Dehydrogenase  
+LOQ  : Limit of Quantification  
+Ltd. : Limited  
+mcg : Microgram  
+mcg/mL  : Microgram/milliliter  
+mg/dL  : milligram/deciliter  
+mL : Milliliter  
+N-Ac-5-ASA   N-acetyl -5-aminosalicylic acid  
+No. : Number  
+NSAIDs   Nonsteroidal  Anti-Inflammatory Drugs  
+OECD  : Organisation for Economic Co -operation and Development  
+OTC  : Over the Counter  
+P/A : Posterio -anterior  
+pH : The negative of the decimal logarithm of the H+ concentration  
+pKa : Ionization constant  
+QA : Quality Assurance  
+rpm : Rotations Per Minute  
+SAE  : Serious Adverse Event  
+SAS : Statistical Analytical Software  
+SGOT  : Serum Glutamate Oxaloacetate Transaminase  
+SGPT  : Serum Glutamate Pyruvate Transaminase  
+SJS  Stevens -Johnson Syndrome  
+SOP : Standard Operating Procedure  
+t1/2 : The time required for the drug concentration to decrease by 50 
+percent from the maximum concentration.  
+TEN   Toxic Epidermal Necrolysis  
+Tmax : Time taken to reach the peak plasma concentration  
+U : Units  
+USA  : United States of America  
+USFDA  : United States Food and Drug Administration  
+VIN : Veeda Clinical Research, India  
+WBC  : White Blood Cell  
+WMA  : World Medical Assembly
+
+--- Page 16 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 16 of 59  
+ 
+5.0 INVESTIGATORS AND STUDY ADMINISTRATIVE STRUCTURE  
+ 
+5.1 Clinical Research, Bioanalytical  Services, Pharmacokinetics & Biostatistics Services  
+and Quality Assurance Services  
+ 
+ 
+ 
+Clinical Center : 
+ 
+Veeda Clinical Research Ltd.,  
+2nd, 3rd & 4th Floor  
+Shivalik  Plaza, Near I.I.M., Ambawadi  
+Ahmedabad  – 380 015, India.  
+Phone: +91 -79-67773000     
+Quality Assurance Services, Pharmacokinetic and Statistical Center:  
+ 
+Veeda Clinical Research Ltd.  
+Shivalik Plaza, Near I.I.M., Ambawadi  
+Ahmedabad – 380 015, India    
+Phone: +91 -79-6777 3000  
+ 
+Volunteer Screening Center:  
+ 
+Veeda Clinical Research Ltd.,  
+601 to 608, 6th Floor, Skylar, Corporate Road,  
+Prahladnagar, Ahmedabad - 380015,  
+Gujarat, India  
+Phone No.: 7043422600, 7043622600  
+  
+ Bioanalytical phase of the study  
+ 
+Veeda Clinical Research Ltd.  
+Rev. No. Sur. No. 12/1, Insignia, Corporate House,  
+Nr. Grand Bhagvati Hotel,  
+Sindhu Bhavan Road, S. G. Highway,  
+Bodakdev, Ahmedabad,  
+Gujarat, 380054, India  
+Phone No.:  +91-79- 6777 3000   Principal Investigator  : Dr. Alpesh Rajput  
+Head – Bioanalytical  : Ms. Swati Guttikar  
+Pharmacokinetics and Biostatistics  : Mr. Maheshkumar Judal  
+Head Quality Assurance  : Ms. Amee  Kanuga  
+Management Representative  : Mr. Ajay Tandon
+
+--- Page 17 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 17 of 59  
+ 
+ 
+5.2 Clinical Laboratory Services  
+ 
+Supratech Micropath Laboratory and Research Institute Pvt. Ltd.  
+‘KEDAR’ Opp. Krupa  Petrol Pump  
+Nr. Parimal Garden  
+Ahmedabad – 380 006, India  
+Phone No.: +91 -79-40408181  
+                   +91-79-61618181    
++91-79-26408181  
+  
+5.3 Radiological Services  
+  
+Shachi Digital X -Ray, Sonography and Color Doppler Clinic  
+F-2, 3, Balaji centre, Opp. Gurukul, Drive -in road,  
+Memnagar, Ahmedabad -380 052  
+ Phone: +91 -79-27491622  
+  
+ And / or  
+ 
+Medicive Diagnostic Center  
+503 Skylar, Opp. Prahaladnagar Fire Station,  
+Prahaladnagar 380 015, Ahmedabad, Gujarat  
+            (M) 9555 243 243  
+ 
+5.4 Emergency Care Hosp ital 
+  
+Sterling Hospital,  
+ Memnagar  
+ Ahmedabad – 380 052  
+ Phone: +91 -79-2748 1415 / 5767  
+ 
+5.5 Medical Experts  
+ 
+  
+ Sponsor's Medical Expert:  
+Dr. Ilesh Changela  
+Representative, Global Clinical Affairs 
+to: 
+Amneal EU, Limited  
+Tel. (O) +91 -79-67778300 Ext - 9011  
+Fax: + 91 -79-26778315  
+Email: ilesh@amnealindia.com  Ronald Sanwo, MD, MPH,  
+Representative, Pharmacovigilance 
+Safety Physician to:  
+Amneal EU, Limited  
+Tel. No: +1 - 877-835-5472 –Main;  
+Fax No.: +1 - 631-924-5145  
+Email: drugsafety@amneal.com
+
+--- Page 18 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 18 of 59  
+ 
+6.0 BACKGROUND INFORMATION2 
+ 
+6.1 Introduction  
+ 
+Phytonadione is a vitamin, which is a clear, yellow to amber, viscous, odorless or nearly 
+odorless liquid. It is insoluble in water, soluble in chloroform and slightly soluble in 
+ethanol. It has a molecular weight of 450.70.  
+ 
+Phytonadione is 2 -methyl -3-phytyl -1, 4-naphthoquinone. Its empirical formula is C 31 
+H46 O2 and its molecular structure is:  
+ 
+Vitamin K 1 Injection (Phytonadione Injectable Emulsion, USP) is a yellow, sterile, 
+nonpyrogenic  aqueous dispersion available for injection by the intravenous, 
+intramuscular and subcutaneous routes. Each milliliter contains phytonadione 2 or 10 
+mg, polyoxyethylated fatty acid derivative 70 mg, dextrose, hydrous 37.5 mg in water 
+for injection; benzyl alcohol 9 mg added as preservative. May contain hydrochloric acid 
+for pH adjustment. pH is 6.3 (5.0 to 7.0). Phytonadione is oxygen sensitive.  
+ 
+6.2 Clinical Pharmacology1  
+ 
+Vitamin K1 Injection (Phytonadione Injectable Emulsion, USP) aqueous dispersion of 
+vitamin K1 for parenteral injection, possesses the same type and degree of activity as 
+does naturally -occurring vitamin K, which is necessary for the production via the liver 
+of active prothrombin (factor II), proconvertin (factor VII), plasma thromboplast in 
+component (factor IX), and Stuart factor (factor X). The prothrombin test is sensitive to 
+the levels of three of these four factors−II, VII, and X. Vitamin K is an essential cofactor 
+for a microsomal enzyme that catalyzes the post -translational carboxyl ation of multiple, 
+specific, peptide -bound glutamic acid residues in inactive hepatic precursors of factors 
+II, VII, IX, and X. The resulting gamma -carboxy -glutamic acid residues convert the 
+precursors into active coagulation factors that are subsequently secreted by liver cells 
+into the blood.  
+ 
+Phytonadione is readily absorbed following intramuscular administration. After 
+absorption, phytonadione is initially concentrated in the liver, but the concentration 
+declines rapidly. Very little vitamin K accumulat es in tissues. Little is known about the 
+metabolic fate of vitamin K. Almost no free unmetabolized vitamin K appears in bile
+
+--- Page 19 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 19 of 59  
+ 
+or urine.  
+ 
+In normal animals and humans, phytonadione is virtually devoid of pharmacodynamic 
+activity. However, in animals and huma ns deficient in vitamin K, the pharmacological 
+action of vitamin K is related to its normal physiological function, that is, to promote 
+the hepatic biosynthesis of vitamin K dependent clotting factors.  
+ 
+The action of the aqueous dispersion, when administer ed intravenously, is generally 
+detectable within an hour or two and hemorrhage is usually controlled within 3 to 6 
+hours. A normal prothrombin level may often be obtained in 12 to 14 hours.  
+ 
+In the prophylaxis and treatment of hemorrhagic disease of the newborn, phytonadione 
+has demonstrated a greater margin of safety than that of the water -soluble vitamin K 
+analogues.  
+ 
+6.3 Pharmacokinetics  
+ 
+Absorption:  
+Phytonadione  is readily absorbed following intramuscular administration.  
+ 
+Distribution:  
+After absorption, phytonadione is initially concentrated in the liver, but the 
+concentration declines rapidly. Very little vitamin K accumulates in tissues.  
+ 
+Elimination:  
+Little is  known about the metabolic fate of vitamin K. Almost no free unmetabolized 
+vitamin K appears in bile or urine.  
+6.4 Adverse Reactions 
+Deaths have occurred after intravenous and intramuscular administration.  
+Transient "flushing sensations" and "peculiar" sensations of taste have been observed, 
+as well as rare instances of dizziness, rapid and weak pulse, profuse sweating, brief 
+hypotension, dyspnea, and cyanosis.  
+Pain, swelling, and tenderness at the injection  site may occur.  
+The possibility of allergic sensitivity including an anaphylactoid reaction, should be 
+kept in mind.
+
+--- Page 20 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 20 of 59  
+ 
+Infrequently, usually after repeated injection, erythematous, indurated, pruritic plaques 
+have occurred; rarely, these have progressed to scleroderma -like lesions that have 
+persisted for long periods. In other cases, these lesions have resembled erythema 
+perstans.  
+Hyperbilirubinemia has been observed in the newborn following administration of 
+phytonadione. This has occurred rarely and primarily with doses above those 
+recommended  
+6.5 Indications and usage  
+ 
+Vitamin K1 Injection (Phytonadione Injectable Emuls ion, USP) is indicated in the 
+following coagulation disorders which are due to faulty formation of factors II, VII, IX 
+and X when caused by vitamin K deficiency or interference with vitamin K activity.  
+ 
+Vitamin K1 Injection is indicated in:  
+ 
+ anticoagulant -induced prothrombin deficiency caused by coumarin or 
+indanedione  derivatives;  
+ prophylaxis and therapy of hemorrhagic disease of the newborn;  
+ hypoprothrombinemia due to antibacterial therapy;  
+ hypoprothrombinemia secondary to factors limiting absorption or s ynthesis of 
+vitamin K, e.g., obstructive jaundice, biliary fistula, sprue, ulcerative colitis, 
+celiac disease, intestinal resection, cystic fibrosis of the pancreas, and regional 
+enteritis;  
+ other drug -induced hypoprothrombinemia where it is definitely show n that the 
+result is due to interference with vitamin K metabolism, e.g., salicylates.  
+ 
+6.6 Dosage and administration  
+ 
+Whenever possible, Vitamin K1 Injection (Phytonadione Injectable Emulsion, USP) 
+should be given  by the subcutaneous route (See Box Warning). When intravenous 
+administration is considered unavoidable, the drug should be injected very slowly, not 
+exceeding 1 mg per minute.  
+ 
+Protect from light at all times.  
+Parenteral drug products should be inspected visually for particulate matter and 
+discoloration prior to administration, whenever solution and container permit.  
+ 
+Directions for Dilution  
+Vitamin K1 Injection may be diluted  with 0.9% Sodium Chloride Injection, 5% 
+Dextrose Injection, or 5% Dextrose and Sodium Chloride Injection. Benzyl alcohol as
+
+--- Page 21 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 21 of 59  
+ 
+a preservative has been associated with toxicity in newborns. Therefore, all of the above 
+diluents should be preservative -free (See  WARNINGS). Other diluents should not be 
+used. When dilutions are indicated, administration should be started immediately after 
+mixture with the diluent, and unused portions of the dilution should be discarded, as 
+well as unused contents of the ampul.  
+ 
+Prophylaxis of Hemorrhagic Disease of the Newborn  
+The American Academy of Pediatrics recommends that vitamin K1 be given to the 
+newborn. A single intramuscular dose of Vitamin K1 Injection 0.5 to 1 mg within one 
+hour of birth is recommended.  
+ 
+Treatment of Hem orrhagic Disease of the Newborn  
+Empiric administration of vitamin K1 should not replace proper laboratory evaluation 
+of the coagulation mechanism. A prompt response (shortening of the prothrombin time 
+in 2 to 4 hours) following administration of vitamin K1  is usually diagnostic of 
+hemorrhagic disease of the newborn, and failure to respond indicates another diagnosis 
+or coagulation disorder.  
+ 
+Vitamin K1 Injection 1 mg should be given either subcutaneously or intramuscularly.  
+Higher doses may be necessary if the mother has been receiving oral anticoagulants.  
+Whole blood or component therapy may be indicated if bleeding is excessive. This 
+therapy, however, does not correct the underlying disorder and Vitamin K1 Injection 
+should be given concurrently.  
+ 
+Anticoagu lant-Induced Prothrombin Deficiency in Adults  
+To correct excessively prolonged prothrombin time caused by oral ant icoagulant 
+therapy -2.5 to 10 mg or up to 25 mg initially is recommended. In rare instances 50 mg 
+may be required. Frequency and amount of subs equent doses should be determined by 
+prothrombin time response or clinical condition (See WARNINGS). If in 6 to 8 hours 
+after parenteral administration the prothrombin time has not been shortened 
+satisfactorily, the dose should be repeated.  
+ 
+Vitamin K1 Inj ection (Phytonadione Injectable Emulsion, USP) Summary of Dosage 
+Guidelines . 
+ 
+Newborn  Dosage  
+Hemorrhagic Disease  of the Newborn  
+Prophylaxis  0.5 to 1 mg IM within 1 hour of birth  
+Treatment  1 mg SC or IM  (Higher doses may be 
+necessary if the  mother has been 
+receiving oral  anticoagulants)
+
+--- Page 22 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 22 of 59  
+ 
+Adult  Initial Dosage  
+Anticoagulant -Induced  Prothrombin 
+Deficiency  (caused by coumarin or 
+indanedione  derivatives)  2.5 mg to 10 mg or  up to 25 mg  (rarely 
+50 mg)  
+Hypoprothrombinemia  
+Due to other causes  
+(Antibiotics; Salicylates or other drugs;  
+Factors limiting absorption or synthesis)  2.5 mg to 25 mg or  more (rarely up to  
+50 mg)  
+In the event of shock or excessive blood loss, the use of whole blood or component 
+therapy is indicated.  
+ 
+Hypoprothrombinemia Due to Other C auses in Adults  
+A dosage of 2.5 to 25 mg or more (rarely up to 50 mg) is recommended, the amount 
+and route of administration depending upon the severity of the condition and response 
+obtained.  
+ 
+If possible, discontinuation or reduction of the dosage of drugs interfering with 
+coagulation mechanisms (such as salicylates; antibiotics) is suggested as an alternative 
+to administering concurrent Vitamin K1 Injection. The severity of the coagulation 
+disorder should determine whether the immediate administration  of Vitamin K1 
+Injection is required in addition to discontinuation or reduction of interfering drugs.  
+ 
+6.7 Contraindication s 
+Hypersensitivity to phytonadione or any other component of this medication .  
+6.8 Warnings and Precautions  
+Benzyl alcohol as a preservative in Bacteriostatic Sodium Chloride Injection has been 
+associated with toxicity in newborns. Data are unavailable on the toxicity of other 
+preservatives in this age group. There is no evidence to suggest that the small amount 
+of benzyl alcohol c ontained in Vitamin K1 Injection (Phytonadione Injectable 
+Emulsion, USP), when used as recommended, is associated with toxicity.  
+An immediate coagulant effect should not be expected after administration of 
+phytonadione. It takes a minimum of 1 to 2 hours f or measurable improvement in the 
+prothrombin time. Whole blood or component therapy may also be necessary if bleeding 
+is severe.  
+Phytonadione will not counteract the anticoagulant action of heparin.  
+When vitamin K1 is used to correct excessive anticoagulan t-induced
+
+--- Page 23 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 23 of 59  
+ 
+hypoprothrombinemia, anticoagulant therapy still being indicated, the patient is again 
+faced with the clotting hazards existing prior to starting the anticoagulant therapy. 
+Phytonadione is not a clotting agent, but overzealous therapy with vitami n K1 may 
+restore conditions which originally permitted thromboembolic phenomena. Dosage 
+should be kept as low as possible, and prothrombin time should be checked regularly as 
+clinical conditions indicate.  
+Repeated large doses of vitamin K are not warranted  in liver disease if the response to 
+initial use of the vitamin is unsatisfactory. Failure to respond to vitamin K may indicate 
+that the condition being treated is inherently unresponsive to vitamin K.  
+Benzyl alcohol has been reported to be associated with  a fatal "Gasping Syndrome" in 
+premature infants.  
+WARNING: This product contains aluminum that may be toxic. Aluminum may reach 
+toxic levels with prolonged parenteral administration if kidney function is impaired.  
+Premature neonates are particularly at ris k because their kidneys are immature, and they 
+required large amounts of calcium and phosphate solutions, which contain aluminum.  
+Research indicates that patients with impaired kidney function, including premature 
+neonates, who receive parenteral levels of  aluminum at greater than 4 to 5 mcg/kg/day 
+accumulate aluminum at levels associated with central nervous system and bone 
+toxicity. Tissue loading may occur at even lower rates of administration. 6. 
+6.10 Drug Interactions  
+Anticoagulants  
+Phytonadione  Injectable Emulsion, USP may induce temporary resistance to 
+prothrombin -depressing anticoagulants, especially when larger doses of Phytonadione 
+Injectable Emulsion, USP are used.  
+Should this occur, higher doses of anticoagulant therapy may be needed when resuming 
+anticoagulant therapy, or a change in therapy to a different class of anticoagulant may 
+be necessary (i.e., heparin sodium).  
+Phytonadione Injectable Emulsion, USP does not affect the anticoagulant action of 
+heparin.  
+ 
+Laboratory Tests  
+Prothrombin t ime should be checked regularly as clinical conditions indicate.  
+ 
+Carcinogenesis, Mutagenesis, Impairment of Fertility  
+Studies of carcinogenicity, mutagenesis or impairment of fertility have not been
+
+--- Page 24 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 24 of 59  
+ 
+conducted with Vitamin K1 Injection (Phytonadione  Injectable Emulsion, USP).  
+6.11 USE IN SPECIFIC POPULATIONS  
+ 
+Pregnancy  
+Animal reproduction studies have not been conducted with Vitamin K1 Injection. It is 
+also not known whether Vitamin K1 Injection can cause fetal harm when administered 
+to a pregnant wo man or can affect reproduction capacity. Vitamin K1 Injection should 
+be given to a pregnant woman only if clearly needed.  
+ 
+Nursing Mothers  
+It is not known whether this drug is excreted in human milk. Because many drugs are 
+excreted in human milk, caution s hould be exercised when Vitamin K1 Injection is 
+administered to a nursing woman.  
+ 
+Pediatric Use  
+Hemolysis, jaundice, and hyperbilirubinemia in neonates, particularly those that are 
+premature, may be related to the dose of Vitamin K1 Injection. Therefore, t he 
+recommended dose should not be exceeded  
+6.12 OVERDOSAGE  
+Hemolysis, jaundice, and hyperbilirubinemia in newborns, particularly in premature 
+infants, may result from Phytonadione Injectable Emulsion, USP overdose . 
+ 
+7.0 OBJECTIVES AND PURPOSE  
+Primary Objective: To compare and evaluate the rate and extent of absorption of test 
+product with reference product after a single dose in Normal, Healthy, Adult, Human 
+subjects under fasting condition s. 
+Secondary Objective: To monitor the safety and tolerability of study subjects . 
+ 
+8.0 STUDY DESIGN  
+ 
+A Randomized, Open Label, Balanced, Single -Dose, Two-Treatment, Two -Sequence, 
+Four -Period, Full replicate , Crossover  Bioequivalence  Study in Normal, Healthy, Adult, 
+human subjects  under fasting Conditions  
+ 
+In this study, the two formulations  will be administered as a single Subcutaneous dose 
+to 60 healthy subjects under fasting  conditions as per the following randomized, 2-
+Sequence , 2-treatments, 4-period, full replicate ,cross  over design :
+
+--- Page 25 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 25 of 59  
+ 
+ Period 01 Period 02 Period 03 Period 04 
+Sequence 1 
+(N=30)  Test (T)  Reference (R)  Test (T)  Reference (R)  
+Sequence 2 
+(N=30)  Reference 
+(R) Test (T)  Reference (R)  Test (T)  
+ 
+Rational e: The sponsor has developed the test product. This study is being conducted 
+to characterize the pharmacokinetic profile of the sponsor’s test product in comparison 
+to the reference product after single Subcutaneous dose administration to healthy, adult, 
+huma n subjects under fasting  conditions.  
+ 
+8.1 Number of Subjects  
+ 
+Based on the past study experience , Intra subject variability (%CV) is assumed as  ≈ 
+30%; the sample size has been provided as per the publication available6 by considering 
+the following assumptions:  
+ 
+a. T/R ratio = between 0.90 and 1.11  
+b. Intra -Subject C.V (%) ≈ 30%  
+c. Significance Level = 5% 
+d. Power = 90% 
+e. Bioequivalence Limit = 80.00% – 125.00%  
+ 
+Based on the above estimates a sample size of 44 subjects will be sufficient to establish 
+bioequivalence between formulations with adequate power. However, considering 
+dropouts and withdrawals, a total of 60 subjects will be enrolled in this study.  
+ 
+To dose 60 subjects in period 01 of the study, addition al subjects may be enrolled and 
+housed till period 01 dosing depending on the availability of extra subjects on the day 
+of check -in at Principal Investigator’s discretion to account for any withdrawal prior to 
+dosing in period 01 to ensure dosing of 60 subjects in period 01 of the study. If there is 
+no withdrawal prior to dosing, these subjects will be discharged after dosing in period 
+01. All details will be documented appropriately  
+ 
+If required, study will be conducted in groups and statistical model as d efined in section 
+17.2.1 will be applied for the group assessment. It also requires stringent screening 
+criteria, Hb level and minimum of 55 kg weight  requires logistic arrangements. 
+Considering the study requirements and logistic challenges, study will be  conducted in 
+approximately equal groups.
+
+--- Page 26 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 26 of 59  
+ 
+If replacements are used, the replacement subject will be given the same “Subject No.:” 
+with prefix “A”.  For example, Subject No.: 10 will be replaced by Subject No.: A10. 
+Further replacement for same subject will be numbered like adding prefix “A” (AA10, 
+AAA10……). The randomization sequence for a replacement subject will be the same 
+as for the original subject.   
+ 
+8.2 Randomization Method  
+ 
+Randomization will be  done using SAS® (SAS Institute Inc.,  Cary, NC,  USA) version 
+9.4 or higher. Randomization will be done in blocks using PROC PLAN s o that the 
+design is balanced.  The order of dosing  test ( T) and reference (R) formulations for each 
+subject in each study period will be based on  the randomization schedule.  
+ 
+8.3 Blinding  
+This study will be a randomized open label design  study . However , the analyst will be 
+blinded to the sequence of administration of Test and Reference formulation s until 
+analysis of the study is completed.  
+ 
+8.4 Duration of Study  
+ 
+Subjects will undergo a screening procedure not more than 21 days before the first 
+dosing of the study.  
+ 
+Expected duration of the study will be at least 50 days from the day of admission of first 
+period till end of the study. The actual overall study duration may vary.  
+8.5 Washout period1 
+ 
+ Administration of each product is followed by a sufficiently long period of time to 
+ensure complete elimination of the drug (washout period) before the next 
+administration. As per in -house experience , half -life of E isomer and Z isomer 
+Phytonadione are 18.503 and 2 3.450  hours after subcutaneous administration. Washout 
+period will be a minimum of 10 half -lives of the administered drug. A washout period 
+of at least 14 days will be kept between dosing periods which is sufficient to ensure 
+complete elimination of the drug.  
+ 
+8.6 Study Termination  
+ 
+ Sponsor reserves the right to discontinue the study at any time. Principal Investigator 
+reserves the right to discontinue the study for safety reasons at any t ime. 
+Independent /Institutional  Ethics Committee (IEC) may ask to terminate the study, if
+
+--- Page 27 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 27 of 59  
+ 
+there are major violations of ethical considerations or due to any serious adverse 
+event(s).  Reasons for termination of study will be provided to subjects.  
+ 
+  In case of termination of any bioavailability or bioequivalence study, detailed reasons 
+for termination shall be communicated to the Central Licensing  Authority within thirty 
+working days of termination.  
+ 
+9.0 INVESTIGATIONAL PRODUCTS  (IPs)  
+ 
+Test Product ( T) : Phytonadione Injectable Emulsion, USP 1 0 mg/mL  (1 mL)  
+Manufactured by : Amneal Pharmaceuticals Pvt. Ltd., India  
+ 
+Reference Product 
+(R) : Vitamin K1 Injection ( Phytonadione Injectable Emulsion , 
+USP 10 mg/mL )  
+ 
+Distributed by: Hospira, Inc., Lake Forest,  IL 60045 USA.  
+ 
+Details of batch/lot numbers, Expiry/Retest and manufacture date of the investigational 
+products will be included in the final report.  
+ 
+9.1 Procurement, Storage and Accountability of Investigational Products (IPs)  
+ 
+9.1.1  Receipt and storage of IPs 
+  
+ Adequate supplies of IPs, for dosing and retention will be received by Pharmacy 
+custodian from sponsor. Test and reference formulations will be received in their 
+respective pack as supplied by sponsor. On receipt,  IPs will be transferred to pharmacy  
+and will be stored as per the storage condition /s provided  by sponsor. Certificates of 
+analysis (COA) with the details of product (Product name, Strength, No. of dosage units, 
+Manufacturer, Batch or Lot No., Expiry date /Re-test date  and Storage condition /s) will 
+be provided by the  sponsor.  
+ 
+ The retention samples will be  a minimum of 30 units (individual drug product) each of 
+the test article and reference standard from each shipment. Each reserve sample shall be 
+retained for a peri od of at least 5 years following the date on which the application or 
+supplemental application is approved, or, if such application or supplemental 
+application is not approved, at least 5 years following the date of completion of the 
+study. After completio n of retention period IPs will be handled as per sponsor’s 
+communication.  
+ 
+Post clinical phase completion, unused IPs with retention quantity will be stored as per 
+the storage condition/s provided by sponsor. All undosed IPs will also be stored as per
+
+--- Page 28 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 28 of 59  
+ 
+the storage condition/s provided by sponsor .  
+Investigational products will be handled under sodium vapor lamp  to protect from 
+light .  
+Note: Information on manufactured by/for, marketed/distributed by, marketing 
+authorization holder etc. are based on details p rovided by the Sponsor and/or available 
+literature during  protocol development. Exact details will be captured in the receipt and 
+accountability form by the pharmacist while receiving the investigational products . The 
+same details can be used in the clinic al study report for accuracy and compliance.  
+ 
+9.1.2  IP Accountability  
+ 
+ Accountability for each unit of investigational product will be documented in the 
+respective “I P Accountability Form” for test and reference formulations.  
+ 
+9.2 Dispensing  
+ 
+ Dispensing  pharmacist will dispense the test formulation  (single dose v ial) or reference 
+formulation  (single dose ampoule)  for each subject sufficient for dosing on dosing day 
+in all study periods as per randomization schedule.  Only required number of IP 
+containers will be dispensed (for test (T) and reference (R) product) and remaining 
+investigational product will keep as it is.  Access to dispensed study drugs must be 
+provided only to the Investigator / pharmacist.  IP for each subject will be placed in a 
+separately  labeled carton. The individual subject pack will be labeled.   
+ 
+ Test Product (T):  
+ 
+The dispensing pharmacist will dispense one single -dose vial of investigational product 
+for each subject as per randomization schedule, in individual pre -labeled dispensing 
+container ( black colored zip-lock bag) protected from light and labeled as "For Clinical 
+Research Use Only", and with information about Project No., Subject No., Period, 
+Product type [‘T’ for test product], Name of drug, Strength, Dosage form, R oute of 
+administration, Batch or Lot No., Expiry or retest date, Quantity, Sponsor's Name and 
+Storage condition/s . 
+  
+ Reference Product (R):  
+ 
+The dispensing pharmacist will dispense one ampoule of investigational product for 
+each subject as per randomizat ion schedule, in individual pre -labeled dispensing 
+container (black colored zip -lock bag) protected from light and labeled as "For Clinical 
+Research Use Only", and with information about Project No., Subject No., Period,
+
+--- Page 29 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 29 of 59  
+ 
+Product type [‘R’ for test product] , Name of drug, Strength, Dosage form, Route of 
+administration, Batch or Lot No., Expiry or retest date, Quantity, Sponsor's Name and 
+Storage condition/s . 
+ 
+The required dose (1 mL containing 10 mg Phytonadione) of Reference (ampule) 
+Formulation for each subject will be transferred to the individual dispensing syringe as 
+per randomization schedule  and then after the syringe will be labeled.  
+ 
+An appropriate size needle will be used to load the syringe in order to ensure that the 1 
+mL of medication is avail able for injection. Pull the plunger back so that there is no 
+spillage of medication.  
+ 
+Replace the needle with 27 G. x ½” subcutaneous needle  and adjust the volume of 
+exactly 1mL . Place the syringe in suitable stand to avoid entrapment of air bubble.  
+ 
+The labels on the dispensing syringe will consist of two segments, a fixed and a flag -
+tear off segment. Each segment of label will contain the following information: Project 
+No., Subject No., Period Product type Reference (R)], Name of drug,  strength, Dosage 
+form, Route of administration , Batch or Lot No., Expiry date,  quantity, Sponsor's Name, 
+Storage condition /s as per randomization schedule.  
+ 
+ Two ampules/vials may be used for one subject for dose adjustment of 1 ml, in case 
+of air bubble or spillage of drug while syringe filling. Secondary utilized ampoule/vial 
+will not be utilized for other subject dose adjustment. If required for other subjec t 
+dose adjustment, use fresh ampule/vial for the same.  
+ 
+Note: Dispensing activity will be performed under Laminar Airflow and Sodium 
+vapor lamp at pharmacy area on the day of dosing.  
+ 
+If any particulate matter found in syringe, take immediately fresh vial  or ampoule (as 
+per randomization), syringe and needle for dispensing activity of same subject and 
+keep prior vial or ampoule and filled syringe -needle aside.  
+ 
+NOTE: Separate dispensing manual may be prepared  before start of the study.  
+ 
+9.3 Handling of Unused IPs 
+ 
+Dispensed but un -dosed (e.g., due to subject being unwell or withdrawal from study 
+etc.) investigational products will be returned to the pharmacy after dosing and stored 
+with the remaining un -used investigational products. After co mpletion of clinical phase 
+of the study, all the un -dosed and unused investigational products will be handled as 
+mentioned in section 9.1.1.
+
+--- Page 30 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 30 of 59  
+ 
+Investigation al products will be handled under sodium vapor lamp . 
+ 
+9.4 Maintenance of Randomization  Code and Dispensing Record  
+ 
+ 
+Randomization code and IP dispensing record will be kept in pharmacy under  controlled 
+access. Personnel involved in dispensing IPs (dispensing pharmacist(s)), Principal 
+Investigator  and Quality Assurance personnel will be accountable for ensuring 
+compliance to randomization schedule.  
+ 
+9.5 Breaking Randomization Code  
+  
+ Being an -open label study, this section is not applicable.  However , the analyst will be 
+blinded to the sequence of administration of Test and Reference formulation  until 
+analysis of the study is completed . 
+ 
+10.0 SELECTION AND WITHDRAWAL OF SUBJECTS  
+ 
+ Study  subjects will be screened based on  medical history, clinical examination 
+[including vital signs (blood pressure, body temperature, radial pulse rate and 
+respiratory rate), physical examination and systemic examination], recording of 
+electrocardiogram, urine pregnancy test (only for female subjects) and laboratory 
+investigations of blood a nd urine not more than 21 days prior to first dosing (Refer 
+Annexure -II A). Chest  X-Ray (PA view), taken within 6 months prior to dosing in first 
+period of the study for each volunteer will be considered for assessment.  
+ 
+ Serum -hCG pregnancy test (only for female subjects) (as per Annexure -II(B)), 
+alcohol breath test or urine alcohol  test, urine screen for drugs of abuse will be done  on 
+admission day of each study period. Subjects will be selected based on the following 
+inclusion and exclusion criteria.   
+ 
+10.1 Inclusion Criteria  
+ 
+Subjects will be selected in the  study , if they meet all of the following inclusion criteria:  
+ 
+1. Subjects aged between 18 and 45 years (including both).  
+2. Subject's weight within normal range according to normal values for Body Mass 
+Index (18.5 to 28.0 kg/m2 (both inclusive)) with minimum of 55 kg weight.  
+3. Subjec ts with normal health as determined by personal medical history, clinical 
+examination and laboratory parameters with clinically acceptable ranges . 
+4. Hemoglobin: ≥12. 0 gm% at the time of screening  
+5. Subject having Creatinine Clearance more than 80 ml/min during  screening  
+6. Subjects having clinically acceptable 12 -lead electrocardiogram (ECG).
+
+--- Page 31 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 31 of 59  
+ 
+7. Subjects having clinically acceptable chest X -Ray (PA view).  
+8. Subjects testing  negative to urine screen for drugs of abuse (including 
+amphetamines, barbiturates, benzodiazepin es, marijuana, cocaine, and morphine).  
+9. Subjects testing  negative for urine alcohol/ alcohol breath test.  
+10. Subjects willing to adhere to the protocol requirements and provide written 
+informed consent.  
+11. Subjects who are Non smoker . 
+12. For male subjects:  
+ Subjects willing to follow approved birth control methods (a double barrier 
+method) fo r the duration of the study as judged by the Investigator(s), such as (a 
+double barrier method) condom with spermicide,  condom with diaphragm, or 
+abstinence and subjects should also not donate sperm during this time.  
+13. For Female Subjects:  
+ Female of child bearing potential practicing an acceptable method of birth 
+control for the duration of the study as judged by the investigator(s), such as 
+non-hormonal  intrauterine device (IUD), abstinence or double barrier 
+contraception, i.e., condom + diaphragm, condom + spermicidal or foam , or 
+ Postmenopausal for at least 1 year, or if less than 1 year, then following 
+acceptable contraceptive measures as mentioned above  
+ Surgically sterile (bilat eral tubal ligation, bilateral oophorectomy, or 
+hysterectomy has been performed on the subject).  
+14. Subjects having negative Urine Pregnancy test  at screening and negative serum 
+Pregnancy test on admission day of the study (only for female subjects).  
+10.2 Exclusion Criteria  
+ Subjects will be excluded from the study, if they meet any one of the following 
+ exclusion criteria:  
+1. Hypersensitivity to Phytonadione or related class of drugs or heparin.  
+2. History  or presence of significant urogenital, cardiovascular, pulmonary, hepatic, 
+renal, gastrointestinal, endocrine, immunological, dermatological, neurological or 
+psychiatric disease or disorder.  
+3. Any treatment which could bring about induction or inhibition of hepatic 
+microsomal enzyme system within 30 day s prior to period 01 dosing . 
+4. Presence of alcoholism or drug abuse.  
+5. History or presence of asthma, urticaria or other significant allergic reactions.  
+6. History or presence of gastrointestinal bleeding.  
+7. History or presence of significant gastric and/or duodenal  ulceration.  
+8. History or presence of significant thyroid disease, adrenal dysfunction, organic 
+intracranial lesion such as pituitary tumor.  
+9. Difficulty with donating blood.  
+10. Use of any prescribed medications or OTC medication  including vaccines , vitamins
+
+--- Page 32 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 32 of 59  
+ 
+(other than Vitamin K containing drugs) and herbal remedies  within  30 days  prior to 
+admission in period 01.  In any such case subject selection will be at the discretion of 
+the Principal Investigator. Use of Vitamin K containing drugs during the last 3 
+months prior to admission in period 01.  
+11. Subjects with a known daily intake of moderate to high amount of foods and 
+nutritional supplements with a high content of vitamin K1  within 07 days prior to 
+admission  of period 01 . 
+12. Major illness within past  03 months.  
+13. Volun teer who ha s donated blood (1 unit) or participat ed in a drug research study 
+within past 90 days prior to first dose of study drug   
+14. Consumption of xanthine -containing products, tobacco containing products or 
+alcohol or alcohol containing products within 48.00 hours prior to admission  in 
+period 01.  
+15. Consumption of grapefruit or grapefruit juice containing products within 72.00 
+hours prio r to admission  in period 01.  
+16. Positive screening test for any one or more: HIV, Hepatitis B and Hepatitis C.  
+17. History or presence of significant easy bruising or bleeding.  
+18. History or presence of significant recent trauma.  
+19. Female subjects who are currently br east feeding  or pregnant . 
+20. Subjects who have been on an abnormal diet (for whatever reason) during the four 
+weeks preceding the dosing of period 01 . 
+21. Difficulty in taking injectable dosage forms  
+10.3 Withdrawal Criteria  
+ 
+ The Principal Investigator may withdraw a subject from the study or in respective study 
+period for any of the following:  
+ 
+ If subject suffers from significant inter -current illness or undergoes surgery during 
+the study.  
+ If subject is found  to have entered the study in violation of this protocol.  
+ If subject requires any concomitant medication, which may interfere with the 
+pharmacokinetic property of the study medication.  
+ If it is felt in the investigator's opinion that it is not in the subje ct's best interest to 
+continue.  
+ Voluntary withdrawal by the  subject.  
+ If a subject does not report to facility in any period due to own accord, then he/she 
+can be allowed to continue his/her participation in subsequent periods as per 
+investigator’s discreti on. 
+ If a subject cross -participates in other drug trial or trial screening.  
+ Any other justifiable reason, which should be adequately documented.  
+ If found pregnant (for female subjects only).
+
+--- Page 33 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 33 of 59  
+ 
+  Any subject withdrawal during the study with reason thereof shall be documented.  
+ 
+11.0 SUBJECT TREATMENT  
+11.1 Housing  
+ 
+ On entering the study, subjects will be housed in clinical facility of Veeda Clinical 
+Research Ltd. at least 60 hours (Day -3) prior to scheduled  dosing time  and continue d 
+to house till 96.00 hours post -dose in each study period, if the subjects do not suffer 
+from any adverse event . In case of any adverse event, necessary action will be taken till 
+the event subsides .  
+ 
+11.2 Dosing  
+  
+Subjects will fast overnight for at least 10.00 hours before scheduled dosing time. 
+Subjects will be administered 1 mL of Phytonadione Injectable Emulsion, USP 1 0 mg/1 
+mL of Test product or Reference product (as per the randomization schedule) in supine 
+posture und er sodium vapor lamp by subcutaneous injection over the anterior abdominal 
+wall periumbilical region  to each subject in each study period by trained nursing staff/ 
+trained Paramedical staff and supervised by the trained Physician. (Refer ANNEXURE 
+III) 
+ 
+The injection site for next period will be kept opposite to the injection site of previous 
+period .  
+ 
+NOTE: Separate dispensing and dosing procedure manual will be prepare before 
+initiation of the study.  
+ 
+11.3 Dosing Compliance  
+ 
+The syringe will be inspected to ensure the dose fully injected.   
+ 
+Compliance for dosing will be assessed by checking of the subject’s identity with I -
+card before dosing and by pasting the duplicate label of dispensed container on the 
+‘Dosing’ section of individual Case Repor t Form (CRF) . 
+ 
+11.4 Sampling Schedule  
+Sampling schedule is planned to provide an adequate estimation of C max and to  cover 
+the plasma concentration -time curve long enough to provide a reliable estimate of the 
+extent of absorption.
+
+--- Page 34 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 34 of 59  
+ 
+A total of 27 blood samples will be collected during each study period.   
+ 
+Pre-dose blood samples of 4.0 mL will be collected at -48.00, -42.00, -36.00, -30.00, -
+24.00, -18.00, -12.00, -6.00 hours and 0.00 (Pre-dose blood sample will be collect ed 
+within 5 minutes prior to dosing ) hours before dosing.  
+ 
+Post-dose blood samples of 4.0 mL each will be drawn at 0.25, 1.00, 2.00, 4.00, 6.00, 
+8.00, 10.00, 12.00, 14.00, 16.00, 18.00, 20.00, 24.00, 28.00, 36.00, 48.00, 72.00 and 
+96.00 hours after dosing i n each study period.   
+ 
+All blood samples will be collected under sodium vapor lamp. The blood samples will 
+be collected in pre -labeled vacutainer containing K 3EDTA as anticoagulant . Blood 
+sample collected will be placed  on wet ice bath (below 10°C) from point of collection 
+and throughout sample processing up to storage of plasma.  
+  
+11.5 Sample Collection 
+ 
+Samples will be collected through an indwelling cannula placed in a forearm vein. All 
+the in house blood samples (pre -dose and post -dose except 0.00 hour) will be collected 
+within 02 minutes from the scheduled sampling time . Pre-dose blood sample  (0.00 hour)  
+will be collect ed within 05 minutes prior to dosing.  All blood samples will be collected 
+under sodium vapor lamp. The blood samples will be collected in pre -labeled vacutainer 
+containing K 3EDTA as anticoagulant.  Blood sample collected will be placed on wet ice 
+bath (below 10°C) from point of collection and throughout sample processin g up to 
+storage of plasma.  
+ 
+Time of collection of each blood sample (as displayed in the centrally synchronized 
+digital clock) will be recorded in hh:mm  format in the ‘Blood Sample Collection’ 
+section of individual CRF at the end of each blood collection.  Deviations greater than 
+mentioned in this protocol from the scheduled sampling time will be reported as 
+protocol deviations.  
+ 
+Intravenous indwelling cannula will be kept in situ as long as possible by injecting, 0. 3 
+mL of 5 IU/mL of heparin in normal salin e solution to maintain the patency of cannula. 
+While sampling through the cannula, blood samples will be collected after discarding 
+first 0. 3 mL of heparinised blood from the cannula for each in -house blood sample 
+collection  (except for blood sample collection at -48.00, -42.00, -36.00, -30.00, -24.00, 
+-18.00, -12.00, -6.00 hours  which will be collected through direct vein puncture ). 
+ 
+If insertion of cannula is not possible, blood samples may be drawn by a fresh 
+venipuncture  or in case of blockade in an existing cannula,  extra heparinised saline will 
+be injected to stimulate the cannula and later blood samples will be collected after
+
+--- Page 35 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 35 of 59  
+ 
+discarding the heparinised blood . 
+  
+ Blood samples will be collected in pre -labeled (Project No., Subject No., Period, 
+Sampling time point , and Sample code) vacutainer containing K 3EDTA as 
+anticoagulant.  
+ 
+11.6 Blood Volume  
+ 
+The total blood loss will not exceed 485.8  mL for male subjects and 493.8  mL for 
+female subjects  
+ 
+Approximate volume of blood loss  (mL) in a study subject during the study  
+Screening  14.0 mL  (up to)  
+For PK analysis in Period 01  108.0 mL  
+For PK analysis in Period 02  108.0 mL  
+For PK analysis in Period 03  108.0 mL  
+For PK analysis in Period 0 4 108.0 mL  
+Total volume of discarded heparinised blood in all study 
+periods (0.3 mL of discarded heparinised blood prior to each in -
+house blood sample collected through cannula)  22.8 mL  
+Serum ß -HCG tests on the day of check -in of each study period 
+for female subjects (2.0 mL in each study pe riod)  8.0 mL  
+Blood loss for safety assessment during admission day of 
+period 02, 03 and 04  9.0 mL  
+Post study safety assessment  8.0 mL  (up to)  
+Approximate volume of blood loss during the study  485.8 mL(for 
+male) & 493.8 
+mL (for female)  
+Note:  An additional of 10.0 mL blood may be collected to account for hemolyzed 
+sample or clotted sample or sample loss or for extra screening tests or any other 
+reason. Follow -up may be required for any additional blood samples to be drawn.  
+12.0 RESTRICTIONS  
+ 
+12.1 Medication  
+ 
+ Volunteers/Subjects will be instructed not to consume any prescribed or OTC 
+medication including vaccines , vitamins (other than Vitamin k containing drugs) and 
+herbal remedies during last 30 days  prior to admission in period 01 and until study 
+complet ion. Subjects should not take Vitamin K containing drugs during the last 3 
+months prior to admission in period 01  till completion of study except drug administered 
+during this study. If drug therapy other than that specified in the protocol is required
+
+--- Page 36 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 36 of 59  
+ 
+prior to or during the study or in the washout period, decision shall be taken by the 
+Principal Investigator  whether to continue or discontinue the subject based on the 
+following:  
+ 
+ The p harmacology and pharmacokinetics of the non -study medication.  
+ The likelihood of drug -drug interaction, thereby affecting pharmacokinetic 
+comparison of the investigational products.  
+ The time and duration of administration of the non -study medication.  
+ The cl inical judgment about the subject.  
+ 
+12.2 Diet and Water  
+ 
+Subjects will fast overnight from at least 10.00 hours prior to scheduled start time of 
+dosing.   
+ 
+Subjects will receive a standard meal at about -48.00, -44.00, -40.00, -36.00, -24.00, -
+20.00, -16.00 and -12.00 hour before scheduled dosing time and at about 04.00, 08.00, 
+12.00, 24.00, 28.00, 32.00, 36.00, 48.00, 52.00, 56.00, 60.00, 72.00, 76.00, 80.00 and 
+84.00 hours after dosing in each study period. During housing, all meal plans will be 
+identical for all study periods. I f meal, vital signs measurement, and blood sample 
+collection times coincide, blood samples collection and vital signs measurement will be 
+given priority over meal.  
+ 
+Drinking wate r will be allowed at all times as desired.  
+ 
+Subject should have to abstain to taking an unusual diet, for whatever reason (e.g. high 
+potassium or low -sodium), for four weeks prior to receiving the study medicine in 
+period 01 till completion of study.  
+ 
+Subjects will be instructed not to consume any food or nutritional supplements 
+containing moderate to high amount of vitamin K 1 during wash out period and during 
+the study.  
+ 
+In case any subject has any adverse event and requires any change in diet, it will be 
+done after consultation with the Clinical Research Physician/  Investigator . It will not be 
+considered a protocol deviation.  This will however be documented. The subjects will 
+not be provided foods and nutritional supplements containing moderate to high con tent 
+of vitamin K1 during the study.  
+ 
+12.3 Posture  
+ 
+Subject will be asked to remain in supine posture for at least 4 hours  post-dose except
+
+--- Page 37 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 37 of 59  
+ 
+for any procedure/s in each study period . Subjects will be allowed to rise for brief 
+periods under supervision (i.e., use the washroom ) during the restriction period. 
+Thereafter, subjects will be allowed to engage in normal activities while avoiding severe 
+physical exertion.   
+ 
+All the activities  up to 4 hours post dose will be done in supine position  including 
+blood samples, vitals measurements  at bed side.  
+During  adverse event, subject will be given appropriate position and the posture 
+restriction will not be maintained in consultation with prin cipal investigator. This shall 
+not be considered as protocol deviation.  
+12.4 Others  
+ 
+Subjects will be instructed during screening to refrain from smoking, chewing tobacco, 
+pan or pan masala, gutkha , masala (containing betel nut and tobacco) and from 
+consuming alcohol or any alcoholic products, xanthine -containing foods (like 
+chocolate, tea, coffee or cola drinks) or beverages, tobacco containing products for 
+48.00 hours prior to admission in period 01 till the last  blood sample collection in each  
+study  period . Subjects will be instructed during screening to refrain from consuming 
+grapefruit or grapefruit juice containing products 72.00 hours prior to admission  in 
+period 01  till the last blood sample collection in each study  period . Subjects will also 
+be advised not to consume any of the above mentioned products during the non -in-
+house phase of study. Subject will be instructed not to participate in other drug research 
+study or d onate blood anywhere else during the study.  
+ 
+For Male subjects:  Subjects will be counseled about the potential effects on fertility 
+and must use an approved form of birth control from period 1 dosing till the end of the 
+study and should continue for at le ast 30 days after the last dose of the study medication 
+as birth control restriction. Approved birth control methods (a double barrier method) 
+during this period are:  
+ 
+ Condom with spermicide  
+ Condom with diaphragm  
+ 
+Subject should also not donate sperm dur ing this time.  Even if the birth control is used 
+during the study, there is a chance that their partner could become pregnant. If subject’s 
+partner becomes pregnant during the study, subject must be instructed to inform the 
+study doctor immediately.  
+ 
+For Female subjects: Female subjects cannot be in the study if they are pregnant or are 
+breastfeeding. Females should not have unprotected sex with any non -sterile male
+
+--- Page 38 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 38 of 59  
+ 
+partner (i.e. , a nonvasectomised male for at least 06 months) right from period 01 dosing 
+till end of the study  and should continue for at least 30 days from the date of the last 
+dose of study drug . Moreover, they must use an acceptable method of birth control such 
+as non- hormonal intrauterine device (IUD), abstinence or double barrier contrac eption, 
+i.e., condom + diaphragm, condom + spermicidal or foam  during study duration. If they 
+are pregnant or become pregnant during the study, the study drug or procedures may 
+involve risks to the unborn baby, which are currently unforeseeable. If they be come 
+pregnant during the study, they must be instructed to inform the study 
+doctor/investigator immediately. If they are breastfeeding a child then it may not be safe 
+for them to participate in the study.   
+ 
+13.0 EFFICACY ASSESSMENT  
+ 
+Being a bioequivalence  study, there will not be n o clinical efficacy assessment. 
+However, pharmacokinetic parameters of the test and reference formulations will be 
+assessed.  
+ 
+14.0 SAFETY ASSESSMENT  
+ 
+14.1 Eligibility Assessments  
+ 
+Eligibility assessments will be done  before entry of subjects in  the study as per selection 
+and withdrawal criteria of subjects (as per section no.: 10.0).  
+ 
+14.2 Recording Vital Signs and Clinical Examination  
+ 
+Vital signs ( blood pressure and radial pulse rate ) will be measured -48.00 and -24.00 
+hours before schedule time of dosing and within one hour prior to dosing of 
+investigational products (in the morning of the day of dosing) in each study period. Post 
+dose blood pressure and radial pulse rate will be measured at 1.00, 3.00, 6.00, 13.00,  
+25.00, 37.00, 49.00, 61.00, 73.00 and 85.00 hours in each period . 
+ 
+Pre-dose (at -48.00 and -24.00 hours) and Post -dose vital  signs will be measured with 
+the subject in sitting posture (except for the vitals upto  04 hours post dose, i.e. to be 
+measured in supine position) within ± 45 minutes of scheduled time.  
+ 
+Body temperature and COVID -19 symptoms will be measured -56.00, -48.00, -40.00, -
+32.00, -24.00, -16.00, -08.00, 00.00, 08.00, 16.00, 24.00, 32.00, 40.00, 4 8.00, 56.00, 
+64.00, 72.00, 80.00 and 88.00 hours after dosing in each study period. Post -dose body 
+temperature and COVID -19 symptoms will be measured within ±60 minutes of 
+scheduled time.
+
+--- Page 39 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 39 of 59  
+ 
+Note: 00.00  hour body temperature measurement along with covid -19 symptom 
+verification will be done at the time of pre dose vital.  
+ 
+Injection site examination for any local reaction will be performed after 01 hours post 
+dosing , at the time of each post dose vital sign mea surement (within ±45 minutes of the 
+scheduled time) and along with clinical examination performed at the time of discharge 
+in each study period. Injection site monitoring will be done by Investigators/Physicians/ 
+Clinical research physicians.  
+ 
+Clinical exa mination (vital signs (sitting blood pressure, radial pulse rate, body 
+temperature and respiratory rate), physical examination and systemic examination) will 
+be done on admission day, before discharge in each study period. Clinical examination 
+may also be done at any time during the study, if the clinical research physician feels it 
+necessary.  
+ 
+Clinical examination before discharge will begin within 02.00 hours prior to the 
+scheduled time of discharge of each subject in each study period.  
+ 
+Dermatological ex amination for skin rash will be performed within 01 hour before 
+dosing and at about 02.00, 06.00, 12.00 and 24.00 hours after dosing in each period. 
+Post-dose Dermatological examination for skin rash will be performed  with the subject 
+within ±45 minutes of  scheduled time.  
+ 
+Subjects will be questioned for well -being during  clinical examination, recording of 
+Vital signs and during  last in - house blood sample collection in each study period . 
+ 
+In case of abnormality during pre -dose vital signs recording, medica l opinion will be 
+taken whether to dose the subject or not.  
+ 
+Normal limits for vital signs  and clinical examination.  
+ 
+1. Systolic blood pressure between 100 mm Hg to 140 mm Hg.  
+2. Diastolic blood pressure between 60 mm Hg to 90 mm Hg.  
+3. Pulse rate between 50/minute to 100/minute.  
+4. Body temperature between 350C to 37.50C. 
+5. Respiratory rate between 12/minute to 20/minute.  
+ 
+If recordings are found to be beyond the above mentioned reference ranges, decision to 
+repeat vital  signs measurement will be taken by the cli nical research physician in 
+consultation with the Principal Investigator. Any abnormal repeated measurement will 
+be evaluated by a physician and repeated if judged necessary. Clinically significant
+
+--- Page 40 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 40 of 59  
+ 
+abnormal values will be reported as adverse events. Furthe r action may be taken upon 
+physician’s request.  
+ 
+All the activities up to 4 hours of post dose will be done at bed side in supine posture . 
+ 
+Safety assessment test will be done on the admission day of period 02, 03 and 04 as per 
+annexure II (C).  
+ 
+Post-study safety assessment will be done at the end of study as per annexure -II (D).  
+ 
+Hematinics will be provided to all the subjects for two month s at the end of study as a 
+safety  measures . 
+ 
+14.3 Handling and Reporting of A Es 
+ 
+An adverse event (AE) is an y untoward medical occurrence or clinical investigation in 
+a subject after administration of a pharmaceutical product and that does not necessarily 
+have a causal relationship with this treatment.  An AE can therefore be any unfavorable 
+and unintended sign (including an abnormal laboratory finding), symptom, or disease 
+temporally associated with the use of a medicinal (investigational) product, whether or 
+not causally related to the medicinal (investigational) product.  
+ 
+           Following information has t o be recorded for each adverse event individually in an 
+Adverse Event Reporting Form.  
+ 
+ Type of adverse event  
+ Is it serious or non -serious?  
+ Date and time of onset/reporting  
+ Date and time of resolution  
+ Severity (mild, moderate or severe)  
+ Association with the study medication (Certain, Probable / Likely, Possible, 
+Unlikely, Not Related, Conditional / Unclassified, Unassessible / Unclassifiable)  
+ Action taken  
+ Outcome of adverse event (resolved, resolved with squeal, ongoing, unknown or 
+fatal)  
+ 
+  Further, details of the AE, if any.  
+ 
+An “Unexpected Adverse Event” is an adverse event that its nature or severity is not 
+consistent with the applicable product information.
+
+--- Page 41 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 41 of 59  
+ 
+14.4 Serious Adverse Events (SAEs)  
+ 
+A serious adverse event is any untoward medical occurrence during a study which 
+satisfies one or more of the following conditions:  
+ 
+ Results in death,  
+ Is life -threatening,  
+ Requires in -patient hospitalization or prolongation of existing hospitalization,  
+ Results in persistent or significant disability/incapacity/permanent disability, or  
+ Is a congenital anomaly/birth defect.  
+ Important Medical Event  
+ 
+Subjects will be monitored throughout the study period for adverse events. Subjects will 
+be instructed to bri ng to the notice of any study personnel of any adverse event that may 
+occur during their stay at the clinical facility and during the washout period.  
+ 
+Subjects will also be specifically asked about any adverse events throughout the study 
+period during the recording of vital signs. A medically qualified designate will be 
+available round -the-clock during the period of housing at the clinical facility.  
+ 
+All AEs, including both observed and volunteered ones, will be recorded in the Adverse 
+Event Reporting Form s, irrespective of their association with the investigational 
+products. The Independent/Institutional Ethics Committee (IEC) will be informed 
+regarding the AEs as necessary.  
+ 
+Each SAE will be reported to the Sponsor and the IEC within 24 hours from 
+occurr ence/knowledge of occurrence of SAE and a detailed report of the same will be 
+sent within 14 days from knowledge of occurrence of SAE. Veeda Clinical Research 
+Ltd. and/or Sponsor or its representative will be responsible for notification of any 
+serious adv erse event to the Central Licensing Authority (e.g. DCGI) and IEC within 
+24 hours of occurrence/knowledge of occurrence the event as a SAE, a detailed report 
+of the same will be sent within 14 days from knowledge of occurrence of SAE. All 
+adverse events wi ll be summarized in final report. If the investigator fails to report any 
+serious adverse event within the stipulated period, he shall have to furnish the reasons 
+for delay to the satisfaction of the Central Licensing Authority along with the report of 
+the serious adverse event.  
+ 
+ All SAEs will be recorded and reported as per the applicable regulatory requirements.  
+ Each AE will be evaluated for duration, severity and action taken, outcome and 
+association with study medication. The study may be suspended or  terminated 
+depending upon the seriousness of the AEs.
+
+--- Page 42 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 42 of 59  
+ 
+14.5 Follow -up 
+ 
+Subjects will be instructed to report at the clinical facility for post -study examination 
+reports and advice, if any. All adverse events will be treated by clinical research 
+physician  at the clinical facility or in a nearby hospital. All adverse events will be 
+followed up wherever possible to resolution or until clinical research physician  believes 
+that there will be no further change. This may involve additional visits and ad ditional 
+blood samples, if required.  
+ 
+14.6 Classification of Severity of A E 
+ 
+Adverse event will be assessed for onset time, occurrence (single or repeat) and 
+intensity. In terms of intensity,  
+ 
+Mild: Signs and symptoms are transient and minor irritant type; aware of symptom but 
+easily tolerated; causing no loss of time from normal activities; symptoms would not 
+require medication or a medical evaluation.  
+Moderate: Discomfort enough to cause interference with usual activities; persistent or 
+requiring tre atment.  
+Severe:   Any symptom which causes a subject's inability to perform usual activity; 
+needs hospitalization and treatment.  
+14.7 Causality Assessment/Association with the Study Medication  
+  
+Every effort will be made to obtain all the required informati on to determine whether 
+the Adverse Event is related to the study procedure or investigational product (causal 
+relationship).  In terms of relationship,  
+ 
+o Certain: A clinical event, including laboratory test abnormality, occurs in a plausible 
+time relationship to drug administration, and which cannot be explained by 
+concurrent disease or other drugs or chemicals. The response to withdrawal of the 
+drug (decha llenge) should be clinically plausible. The event must be definitive 
+pharmacologically or phenomenologically, using a satisfactory rechallenge 
+procedure if necessary.  
+ 
+o Probable / Likely: A clinical event, including laboratory test abnormality, with a 
+reaso nable time sequence to administration of the drug, unlikely to be attributed to 
+concurrent disease or other drugs or chemicals and which follows a clinically 
+reasonable response on withdrawal (dechallenge). Rechallenge information is not 
+required to fulfil l this information.
+
+--- Page 43 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 43 of 59  
+ 
+o Possible: A clinical event, including laboratory test abnormality, with a reasonable 
+time sequence to administration of the drug, but which could also be explained by 
+concurrent disease or other drugs or chemicals. Information on drug w ithdrawal 
+may be lacking or unclear.  
+ 
+o Unlikely: A clinical event, including laboratory test abnormality, with a temporal 
+relationship to drug administration which makes a causal relationship improbable, 
+and in which other drugs, chemicals or underlying dis ease provide plausible 
+explanations.  
+ 
+o Not Related: A clinical event, including laboratory test abnormality that does not 
+follow a reasonable temporal sequence from administration of the drug; or can 
+reasonably be explained by another obvious cause, such as  underlying diseases, 
+complications, concomitant drugs and concurrent treatments.   
+ 
+o Conditional / Unclassified: A clinical event, including laboratory test abnormality, 
+reported as an adverse event reaction, about which more data is essential for a proper  
+assessment or the additional data are under examination.  
+ 
+o Unassessible / Unclassifiable: A report suggesting an adverse reaction, which 
+cannot be judged because information is insufficient or contradictory, and which 
+cannot be supplemented or verified.  
+ 
+15.0 SAMPLE PROCESSING AND  TRANSFER  
+ 
+After collection of blood samples from all the subjects at each time point, study 
+personnel will centrifuge the samples at 4000 rpm for 10 minutes at 4°C (short term 
+excursion permitted up to 8°C).  
+ 
+Centrifugation will  be done under sodium vapor lamp.  
+ 
+For all the blood samples, the plasma obtained after centrifugation will be aliquoted into 
+two pre -labeled (Project No., Subject No., Period, Sampling time point and Sample 
+code) cryo vials. In first Cryo vial (Aliquot 1) , 1.0 mL of plasma will be transferred and 
+in second Cryo vial, approximately 0.7 mL of plasma (Aliquot 2) will be transferred. 
+After separation of plasma into Cryo vials, they will be stored below -150 C at clinical 
+facility.   
+ 
+Sample processing activity  will be done under sodium vapor lamp.  
+ 
+For one particular time point, the time between the last sample collection and 
+centrifugation start should not exceed 45 minutes and the time between the last sample
+
+--- Page 44 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 44 of 59  
+ 
+collection and final storage of sample in deep fre ezer should not exceed 90 minutes.  
+ 
+After completion of each clinical study period of study, the plasma samples will be 
+transferred from the clinical research facility to the bioanalytical research facility of 
+Veeda Clinical Research Ltd. and stored at -78 ± 8°C until analysis.   
+ 
+While transferring the samples, adequate measures will be taken for maintaining the 
+temperature and integrity of samples.  
+ 
+After completion of analysis Aliquot 1 will be discarded and aliquot 2 will be stored at 
+-78 ± 8°C  and/or  -20±5°C. 
+ 
+All Plasma  samples will be transported to bioanalytical site in at least two shipments, 
+with each set of aliquots in separate shipment. Once the bioanalytical site confirms the 
+receipt of the first shipment  the second set of aliquots will be shipped. The samples will 
+be packed with sufficient quantity of dry ice for maintaining the integrity of samples. 
+Data logger will be kept to monitor the temperature during shipment.  
+ 
+16.0 BIOANALYTICAL PROCEDURES  
+  
+Drug assays will be performed at the Bioanalytical Research department of Veeda 
+Clinical Research Ltd.  Plasma concentrations of Phytonadione (both E isomer (trans -
+configuration) and Z isomer (cis -configuration)) in plasma will be quantified using a 
+validated analytical method under sodium vapor lamp .  
+ 
+16.1 Method Validation  
+ 
+Method validation of Phytonadione  [both E isomer (trans -configuration) and Z isomer 
+(cis-configuration)] in human Plasma  has been carried ou t under sodium vapor lamp by 
+using the bioanalytical method developed at Veeda Clinical Research Ltd.   
+The analytical method has been validated by using sufficient calibration curve points 
+and quality control samples for the sensitivity, specificity, matr ix effect, linearity, 
+ruggedness, accuracy and precision (repeatability and reproducibility), percent recovery 
+and stability of samples (freeze -thaw stability, bench -top stability, auto sampler 
+stability, short -term and long -term stability of stock solutio n). 
+  
+16.2 Assay of Samples  
+ 
+Phytonadione [both E isomer (trans -configuration) and Z isomer (cis -configuration)], 
+in human plasma will be quantified using validated LC -MS/MS bioanalytical method 
+under sodium vapor lamp .
+
+--- Page 45 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 45 of 59  
+ 
+Samples of all subjects completing at -least two study periods (with at  least one test and 
+reference treatment or both reference treatment) as per approved protocol will be 
+analyzed.  Also, plasma sample of subjects withdrawn due to adverse event will also b e 
+analyzed.   (If a subject is discontinued and no post dose samples are collected, then pre -
+dose sample of that period of such subject would not be analyzed) . 
+ 
+The analysis of subject’s samples will be done  using a calibration curve with quality 
+control samples, distributed throughout each batch. The details for the preparation of 
+the calibration curve and quality control samples and the analytical batch acceptance 
+criteria will be discussed in the respectiv e in-house procedure. The analyst will not have 
+access to the randomization schedule until analysis of the study is completed.  
+ 
+The criteria for reanalysis & reintegration of the sample data will be followed as per 
+Bioanalytical  study plan for ‘Repeat analysis’ & ‘Chromatogram acceptance criteria’ 
+respectively and according to the guidelines set by the Regulatory Agencies.  
+16.3 Incurred Study sample analysis  
+ 
+Incurred Study sample analysis will be done to ensure method reproduci bility as per 
+SOP (VIN -BRD -092).  
+ 
+17.0 PHARMACOKINETICS AND STATISTICAL ANALYSIS  
+ 
+Pharmacokinetic analysis for plasma concentration vs. time profile of Baseline -
+uncorrected and Baseline -corrected  Phytonadione [E isomer (trans -configuration) and 
+Z isomer (c is-configuration)] will be performed on the data obtained from subjects who 
+completed at least two periods (one test and one reference formulation or both reference 
+formulations) .  
+ 
+Inclusion of subjects for statistical analysis will be done as per following table:  
+Category  Study Period Study 
+Period  SWR 
+calculations  Scaled Average BE 
+If SWR is ≥ 0.294)  Average 
+BE 
+(If SWR 
+is < 
+0.294)  95% 
+Upper 
+confiden
+ce bound  Point 
+Estimate  
+A All 4 study periods  Yes Yes Yes Yes 
+B 3 study periods with 
+Reference  Twice and 
+Test once  Yes Yes No Yes 
+C 3 study periods with No No No Yes
+
+--- Page 46 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 46 of 59  
+ 
+Reference once and Test 
+twice  
+D 2 study periods with 
+Reference once and Test 
+once  No No No Yes 
+E 2 study periods with 
+Test twice  No No No No 
+F 2 study periods with 
+Reference twice  Yes Yes  No  No 
+G 1 study period (with any 
+one treatment)  No No No No 
+Note: Based on the above table, subjects in section E and section G will be excluded 
+from analysis . 
+ 
+The data from  the subject’s withdrawn due to adverse events/any other reasons will also 
+be used for pharmacokinetic and statistical analysis for completed periods prior to 
+withdrawal, if he/she completes at least two periods (one test and one reference 
+formulation or both r eference formulations) and meet the above conditions. The data of 
+withdrawn periods will not be used for pharmacokinetic and statistical analysis.  
+However, these concentration data will be tabulated in a separate table.  
+ 
+Unbalanced sequences will be consi dered for calculations when there are more dropouts 
+from the same sequence.  
+ 
+All concentration values below the Limit of Quantification (LOQ) will be set to “zero” 
+prior to baseline correction for all pharmacokinetic and statistical calculations. Any 
+missing concentration will be reported as “Missing” and any non-reportable 
+concentration values due to insufficient quantity remains for repeat analysis or any other 
+reason as per in -house procedure will be reported as NR.  
+ 
+17.1 Pharmacokinetic Parameters  
+ 
+Employing the estimated concentration time profiles of Phytonadione [both E isomer 
+(trans -configuration) and Z isomer (cis -configuration)], the baseline concentration will 
+be calculated by taking an average of pre -dose concentrations at -48.00, -42.00, -36.00, 
+-30.00, -24.00, -18.00, -12.00, -6.00 and 0.00 hour. If the baseline levels are stable at -
+24.00 hours, then baseline correction for -24.00 hours will be used rather than -48.00 
+hours.  
+ 
+1) Regression analysis over -24.00 to 0.00 hour pre -dose concent ration will be carried 
+out using PROC REG in SAS® Software, Version 9.4 or higher.
+
+--- Page 47 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 47 of 59  
+ 
+2) Model statement of PROC REG will include fixed effect of time.  
+3) If 90% CI for time factor (slope parameter) includes zero, it will be claimed that 
+the baseline levels are stable at -24.00 hours and baseline correction from -24.00 
+hours to 0 hour pre -dose concentration will be used for further pharmacokinetic 
+evaluation.  
+4)  If 90% CI for time factor (slope parameter) does not include zero, it will be 
+claimed that the ba seline levels are not stable at -24.00 hours and baseline 
+correction for -48.00 hours to 0 hour pre -dose concentration will be used for further 
+pharmacokinetic evaluation.  
+ 
+Note: Assessment to check if baseline levels are stable or not will be conducted 
+separately for E isomer (trans -configuration) and Z isomer (cis -configuration) and will 
+be applied for respective analyte separately.  
+ 
+Incase baseline is found to be stable for any Period(s), baseline correction will be 
+conducted as described above from -24.00 hours to 0.00 hour pre -dose concentration 
+for that specific Period(s).  
+ 
+In case  for any of the study Period(s) baseline values are not found to be stable, baseline 
+correction will be conducted from -48.00 hours to 0.00-hour pre-dose concentration for 
+that specific Period(s).  
+ 
+The mean of the pre -dose phytonadione levels should be used for the baseline 
+adjustment 0.00 hour and all of the post -dose levels. The adjustment is to be performed 
+by subtracting the mean of the pre -dose phytonadione [for both E i somer (trans -
+configuration) and Z isomer (cis -configuration)] levels from each post dose plasma 
+concentration (including pre -dose at 0.00 hr) prior to the calculation of the 
+pharmacokinetic parameters. Baseline concentrations should be determined for each 
+dosing period, and baseline corrections should be period specific. If a negative plasma 
+concentration value results after baseline correction, this should be set to 0 prior to 
+calculating the baseline -corrected AUC and C max. 
+ 
+Pharmacokinetic parameters lik e C max, AUC 0-t, AUC 0-∞, Tmax, t1/2, Kel, R2_adjusted  and 
+AUC_%Extrap_obs for Phytonadione (E isomer (trans -configuration)) and 
+Phytonadione (Z isomer (cis -configuration)) will be calculated using baseline corrected 
+and uncorrected plasma concentration vs. time profile (Actual time of sample 
+collection) data of both investigational products in individual subjects using Non -
+Compartmental analysis by using Phoenix WinNonlin® software version 8. 3 or higher 
+version : 
+ 
+ 
+Primary parameters:  
+AUC 0-t The area under the plasma concentration versus time curve, from 
+time 0 to the last measurable concentration, where t = time of last
+
+--- Page 48 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 48 of 59  
+ 
+measurable concentration, calculated using linear trapezoidal 
+method.  
+AUC 0- The area under the plasma concentration versus  time curve from time 
+0 to infinity.  
+AUC 0-∞ = AUC 0-t + C last/Kel; where C last is last measurable 
+concentration, K el is elimination rate constant.  
+Cmax Maximum measured plasma concentration over the time span 
+specified  
+ 
+Secondary parameters:  
+Tmax Time of the maximum measured plasma concentration. If the 
+maximum -value occurs at more than one time point, T max is defined 
+as the first time -point with this value.  
+Kel The elimination rate constant associated with the terminal (log -
+linear) portion of the curve. Estimated by linear regression of time 
+vs. log concentration using best fit method.  
+t½  The terminal elimination half -life, calculated as ln(2)/K el 
+AUC_%Ext
+rap_obs Percentage of AUC 0- due to extrapolation from T last to infinity and 
+calculated by:  
+100*(AUC 0- - AUC 0-t) / AUC 0- 
+AUC_%Extrap_obs measures the residual area.  
+R2_adjusted  
+ Goodness of fit statistic for the terminal phase, adjusted for the 
+number of points used in the estimation of K el. 
+ 
+ 
+A subject profile will be excluded from K el, AUC_%Extrap_obs, R2_adjusted, AUC 0- 
+and t 1/2 for cases that do not exhibit a terminal log -linear phase in the concentration 
+versus time profile. However, such subjects shall be considered for C max, T max and 
+AUC 0-t calculations.  
+ 
+For either baseline uncorrected or baseline corrected data, if the pre -dose concentration 
+is ≤ 5 percent of C max in that subject, the subject’s data without any adjustments will be 
+included in all pharmacokinetic and statistical analysis.  
+ 
+For baseline unc orrected data, no subject will be dropped from any pharmacokinetic 
+and statistical analysis  even when the pre -dose concentration is > 5 percent of C max. 
+ 
+However, for baseline corrected data, if the Time 0 concentration is > 5 percent of C max 
+for any subje ct in any of the period,  then subject will be excluded from statistical 
+analysis of particular Period. However, subject will remain in the pharmacokinetic 
+analysis .
+
+--- Page 49 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 49 of 59  
+ 
+For the pharmacokinetic analysis, actual time of sample collections will be used.  
+ 
+17.2 Statistica l Analysis  
+ 
+ Descriptive statistics (No. of observation, mean, standard deviation, coefficient of 
+variation, minimum, median, maximum and geometric mean) will be computed for each 
+pharmacokinetic parameter for the test and reference product using Phoenix 
+WinNonlin® 8.3 or higher version for baseline corrected and baseline uncorrected 
+Phytonadione [E isomer (trans -configuration) and Z isomer (cis -configuration)] . 
+  
+Using the SAS® package (SAS Institute Inc., Cary, NC, USA, version 9.4 or higher), 
+the statistical analysis  of the ln -transformed pharmacokinetic parameters C max, AUC 0-t 
+and AUC 0- will be performed for baseline corrected and baseline uncorrected  
+Phytonadione [E isomer (trans -configuration) and Z isomer (cis -configuration)].  
+ 
+Statistical analyses will be perfor med on baseline corrected and baseline uncorrected  
+Phytonadione data [E isomer (trans -configuration) and Z isomer (cis -configuration)] 
+and reported using the approaches, namely, reference scaled average bioequivalence, 
+conventional average bioequivalence a pproach based on the S WR. 
+ 
+However, bioequivalence will be concluded as per within -subject standard deviation of 
+reference formulation,  termed as S WR. If SWR is < 0.294 for a particular primary 
+pharmacokinetic parameter, bioequivalence will be concluded  using conventional 
+average bioequivalence approach. If SWR is ≥ 0.294 for a particular primary 
+pharmacokinetic parameter, bioequivalence will be concluded using reference scale 
+average bioequivalence approach.  
+ 
+Note:   
+ 
+The pharmacokinetics and statistica l data of baseline corrected Phytonadione [Z isomer 
+(cis-configuration)]  along with individual and mean concentrations, individual and 
+mean pharmacokinetic parameters and Geometric means and ratios of means will be 
+submitted as supportive evidence of compa rable therapeutic outcome, but will not be 
+considered for bioequivalence conclusion. The pharmacokinetics and statistical data of 
+baseline uncorrected Phytonadione [E isomer (trans -configuration) and Z isomer (cis -
+configuration)] will also be submitted, bu t will not be considered for bioequivalence 
+conclusion.  
+17.2.1  Analysis of variance  
+ 
+For baseline uncorrected and baseline corrected Phytonadione [E isomer (trans -
+configuration) and Z isomer (cis -configuration)], the within -subject standard deviation,
+
+--- Page 50 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 50 of 59  
+ 
+termed as S WR, will be evaluated using PROC MIXED in SAS® Software with sequence 
+as fixed effect for the reference data of ln -transformed pharmacokinetic parameters 
+Cmax. AUC 0-t and  AUC 0-.   
+ 
+Reference – Scale  Average Bioequivalence Approach for baseline uncorrected and 
+baseline corrected Phytonadione [E isomer (trans -configuration) and Z isomer 
+(cis-configuration)]:  
+ 
+The analysis of ln -transformed pharmacokinetic parameters Cmax. AUC 0-t and  AUC 0- 
+(for which S WR ≥ 0.294) will be analyzed by PROC MIXED using ANOVA model. The 
+statistical model will contain fixed effect sequence.  
+ 
+Conventional Average Bioequivalence Approach for baseline uncorrected and 
+baseline corrected Phytonadione  [E isomer (trans -configuration) and Z isomer 
+(cis-configuration)]:  
+ 
+The ln -transformed pharmacokinetic parameters Cmax. AUC 0-t and  AUC 0-of baseline 
+uncorrected and baseline corrected Phytonadione [E isomer (trans -configuration) and Z 
+isomer (cis -configur ation)] will be analyzed by PROC MIXED using ANOVA model 
+with the main effects of treatment, period and sequence as fixed effects and subject as 
+random effect.  
+ 
+The sequence effect will be tested at the 0.10 level of significance using the subjects 
+nested within sequence mean square from the ANOVA as the error term. All other main 
+effects will be tested at the 0.05 level of significance against the residual error from the 
+ANOVA as the error term.    
+ 
+Each analysis of variance will include calculation of lea st-square means, the difference 
+between the adjusted formulation means and the standard error associated with the 
+difference. The above analyses will be done using procedure PROC MIXED in SAS® 
+Software, Version 9.4 or higher.  
+ 
+The geometric least square means for test and reference formulations will be obtained 
+by taking the exponent of least square means of test and reference formulations for C max. 
+AUC 0-t and  AUC 0-.  
+ 
+If the study will be conducted in groups, then below statis tical model will be applied.  
+ 
+The log  (natural) -transformed pharmacokinetic parameters (C max, AUC 0-t and AUC 0-∞) 
+will be analyzed using a mixed effects ANOVA model with the main effects of group, 
+sequence, group*sequence, period(group), formulation and group*formulation as fixed 
+effects  subject as random effect . If group*formulation term found not significant at 5% 
+level of significance, then the term group*formulation will be dropped from the model.
+
+--- Page 51 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 51 of 59  
+ 
+If group*formulation term found significant at 5% leve l of significance, then the term 
+group*formulation will be keep in the model.  
+ 
+17.2.2  Intra -subject Variability  
+ 
+Intra -subject variability will be calculated using mean square error of ANOVA for ln -
+transformed analysis of C max. AUC 0-t and  AUC 0-for baseline uncorrected and baseline 
+corrected Phytonadione [E isomer (trans -configuration) and Z isomer (cis -
+configuration)] . 
+ 
+17.2.3  Power  
+ 
+ Power of test to detect at least 20% mean difference between formulations will be 
+calculated and reported for ln -transformed pharmacokinetic parameters C max. AUC 0-t 
+and  AUC 0- for baseline uncorrected and baseline corrected Phytonadione [E isomer 
+(trans -configuration) and Z isomer (cis -configuration)] . 
+ 
+17.2.4  Ratio Analysis  
+ 
+Reference – Scale  Average Bioequivalence  Approach:  
+ 
+The point estimates (test/reference geometric mean ratio) will be calculated for C max. 
+AUC 0-t and  AUC 0-of baseline uncorrected and baseline corrected Phytonadione [E 
+isomer (trans -configuration) and Z isomer (cis -configuration)].  
+ 
+Conventional  Average Bioequivalence Approach:  
+ 
+Ratio analysis will be performed by taking the ratio of geometric least square means of 
+test to reference formulations for C max. AUC 0-t and  AUC 0-of baseline uncorrected and 
+baseline corrected Phytonadione [E isomer (tran s-configuration) and Z isomer (cis -
+configuration)].  
+ 
+The comparison of interest is T vs. R, so the ratios determined will be of the form T/R, 
+where T = Test formulation and R = Reference formulation.  
+17.2.5  90% Confidence Interval  
+ 
+Reference – Scale  Average Bioequivalence Approach:  
+ 
+A 95% upper confidence bound for (µ T - µR)2 - θ*S2WR and the point estimate 
+(test/reference geometric mean ratio) will be calculated for baseline uncorrected and 
+baseline corrected Phytonadione  [E isomer (trans -configuration) and Z isomer (cis -
+configuration)]
+
+--- Page 52 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 52 of 59  
+ 
+where μ T and μ R are the averages of the ln -transformed pharmacokinetic parameters 
+Cmax. AUC 0-t and  AUC 0-for the test and reference products respectively, testing will be 
+done at α=0.05; and θ is the scaled average BE limit.  
+Further to it, θ = (ln Δ) 2/ σ2W0 
+ 
+where Δ is 1.25, the usual average BE upper limit for the untransformed test/reference 
+ratio of geometric means and σ W0=0.25.  
+ 
+Conventional Average Bioequivalence Approach:  
+ 
+ 90% conf idence intervals for the geometric least squares mean ratio of (T/R) will be 
+calculated and reported for C max. AUC 0-t and  AUC 0-for baseline uncorrected and 
+baseline corrected Phytonadione [E isomer (trans -configuration) and Z isomer (cis -
+configuration)].  
+17.2. 6 Bioequivalence criteria  
+ 
+For baseline corrected Phytonadione [E isomer (trans -configuration)], the 
+bioequivalence will be concluded based on within -subject standard deviation of 
+reference formulation,  termed as S WR for C max. AUC 0-t and  AUC 0-. 
+ 
+Refe rence – Scale  Average Bioequivalence Approach:  
+ 
+When S WR ≥ 0.294 for any of the  baseline corrected  primary pharmacokinetic 
+parameters  (Cmax, AUC 0-t and AUC 0-) of Phytonadione [E isomer (trans -
+configuration)] , below mentioned both the criteria must be satisfied:  
+ 
+ The 95% upper confidence bound for (μ T- μR)2/S2WR determined must be ≤ θ, or 
+equivalently, a 95% upper confidence bound for (μ T- μR)2- θ*S2WR must be ≤ 0 
+(atleast four significant figures); and  
+ The point estimate (test/reference geometric mean ratio) must fall within [0.8000, 
+1.2500].  
+ 
+Conventional Average Bioequivalence Approach:  
+ 
+When S WR < 0.294 for any of the  baseline corrected  primary pharmacokinetic 
+parameters  (Cmax, AUC 0-t and AUC 0-) of  Phytonadione [E isomer (trans -
+configuration)] , 90%  confidence interval for the geometric least square means ratio 
+(T/R) of that parameter must fall within the acceptance range of 80.00% to 125.00%.  
+ 
+17.2. 7 Outlier  detection method  
+ 
+Outliers in a data set are defined as observations that appear to be inconsistent in T/R
+
+--- Page 53 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 53 of 59  
+ 
+ratios with the rest of the data. They can be identified as the values, which completely 
+distort descriptive statistics. Outlier test will be performed using appropr iate statistical 
+method (e.g., using statistical test like Lund's test ) as per the in house SOP for Detection 
+and handling of Outliers . Data would not be removed  from the statistical analysis of BE 
+studies solely because that data are identified as statistical outliers.  
+ 
+Outlier data may only be removed from the BE statistical analysis only if there is a real -
+time documentation demonstrating a protocol violation during the clinical and/or 
+analytical phase of the BE study (e.g., a clinical document in a case report form that the 
+subject did not follow appropriate instruction for dosing). A valid clinical or 
+physiological reason will be explored for such an outlier,  if found, and will be reported 
+if identified by the Principal Investigator of the study.  
+ 
+For bioequivalence study , based on Average Bioequivalence criteria (ABE) approach, 
+the test product will be conside red bioequivalent to the reference product, if the 90% 
+confidence intervals for the ratio (test/reference) of geometric least square means AUC t, 
+AUC 0-∞, and C max are within acceptable BE limits of 80.00% to 125.00%. if the within 
+subject standard deviation of reference product (SWR) is ≥ 0.294, then reference -scaled 
+procedure (RSBE) will be followed for the analysis of that particular pharmacokinetic 
+parameter.  
+ 
+Bioequivalence will be determined for C max, AUC t and AUC i pharmacokinetic 
+parameters based on below criteria:  
+ 
+i. A 95% upper confidence bound for (µT -µR)2 – θ*S2WR≤0, (numbers should be kept 
+to a minimum of four significant figures for comparison)  
+ii. The point estimate (test/refe rence geometric mean ratio) must fall within [0.8000 -
+1.2500] inclusively.  
+ 
+If within subject standard deviation of reference product (S WR) is < 0.294, then 
+assessment of bioequivalence will be determined using average bioequivalence 
+methods (i.e. the 90% c onfidence interval of the relative mean C max, AUC t and AUC i of 
+the test to reference formulation for Ln -transformed data should be within 80.00% to 
+125.00%).  
+ 
+If the bioequivalence study meets the acceptable BE limits based on ABE or RSBE 
+approach due to exclusion of subjects from the statistical analysis identified as statistical 
+Outliers (e.g., using statistical test like Lund's test ) for any of the PK parameters (Ln -
+transformed AUC t, AUC 0-∞, and C max) or due to exclusion of subjects from the statistical 
+analysis with no quantifiable concentration of the drug at majority of the time -points, 
+the bioequivalence study will not be repeated and bioequivalence of the test product
+
+--- Page 54 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 54 of 59  
+ 
+will be established by conducting virtual bioequivalence testing using physiologically 
+based pharmacokinetic (PBPK) models or population pharmacokinetic models. Virtual 
+bioequivalence testing using physiologically based pharmacokinetic (PBPK) models or 
+population pharmacokinetic models will be conducted by “Virtually re -dosing” in 
+subjects including outliers by increasing the sample -size (based on the inter -subject 
+variability after including Outliers) in silico and conducting ANOVA analysis on Log -
+transfor med AUC t, AUC 0-∞, and C max using predicted concentrations of the drug.  
+ 
+As shown in the schematic below, based on virtual bioequivalence testing using PBPK 
+models or population pharmacokinetic models, the test product will be considered 
+bioequivalent to  the reference product if the Ln -transformed primary PK parameters 
+(Ln-transformed AUC t, AUC 0-∞, and C max) fall within acceptable BE limits based on 
+ABE or RSBE approach.  
+ 
+Note: The T/R ratios of all the PK parameters must be within 0.80 -1.25 after inclusion 
+and exclusion of Statistical Outliers.  
+ 
+In addition, even after adequate sampling, if the bioequivalence study meets the 
+acceptable BE limits based on ABE or RSBE approach for Ln transformed C max due to 
+inclusion of subjects having first point C max, and if the bioequivalence study fails to 
+meet the acceptable BE limits based on ABE or RSBE approach for Ln -transformed 
+Cmax due to exclusion of subjects having first point C max, the bioequivalence study will 
+not be repeated, and using population pharmacokinetic modeling or Bootstrapping 
+approach, adequate justification will be provided to demonstrate that inclusion of 
+subjects with first point C max will not bias the outcome of the bioequivalence study.  
+ 
+Based on Population Pharmacokinetic or PBPK Modeling, a separate study report will 
+be generated and a synopsis from this analysis will be included in the CSR.  
+ 
+Population Pharmacokinetic or PBPK Modeling will be conducted at:  
+ 
+Learn and Confirm Inc.  
+750 Marcel -Laurin, Suite 235,  
+St-Laurent, QC, H4M 2M4,  
+Canada  
+info@learnandconfirm.ca  
+Phone and fax: 514 373 -5346 . 
+ 
+Note: Outlier analysis will only be performed if the study will not meet the criteria.
+
+--- Page 55 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 55 of 59  
+ 
+ 
+17.2. 8 Safety data  
+ 
+All subjects who have received at least one dose of the study medication will be 
+included in safety evaluation. Result obtained when evaluating safety and tolerability 
+(adverse events, vital signs  and clinical laboratory tests) will be listed in the report, if 
+applicable.  
+ 
+  
+Fasting BE Study Fails Due to Inclusion of Statistical Outlier(s)
+Study Passes after Excluding Outlier(s) and Study Fails after Including Outlier(s)
+No Need to Repeat the BE Study
+Conduct Population PK or PBPK analysis of all subjects
+“Virtually re -dose” in subjects including outliers by increasing the sample -size in 
+silico.
+Conduct ANOVA analysis on Cmax, AUCtand AUCinfusing predicted concentrations
+Study meets typical BE criteria
+Study Fails
+ Successful Study -Submit      No Yes
+
+--- Page 56 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 56 of 59  
+ 
+18.0 PROTOCOL AMENDMENT  
+ 
+ Any minor changes in the procedures or study design will only be in effect after 
+generating an amendment to the protocol upon mutual agreement with the Sponsor and 
+after obtaining approval or  a favorable opinion from the Independent Ethics Committee 
+(IEC).  
+ 
+ Any significant change in study procedure or study design will only be in effect upon 
+mutual agreement with Sponsor, and after obtaining approval or a favorable opinion 
+from Independent Et hics Committee (IEC).  All such changes will be documented in 
+amended version of protocol and a list of changes with reference to previous version 
+will be generated.  
+ 
+19.0 SOURCE DATA ACCESSIBILITY  
+ 
+The Quality Assurance (QA) auditors and Quality Monitors of Veeda clinical research 
+Ltd. will have the access to the raw data.  
+ 
+Upon request of the sponsor’s monitor, auditor, IRB/IEC, or regulatory authority, the 
+investigator should make available for dir ect access of all requested trial related source 
+data/documents.  
+ 
+20.0 QUALITY CONTROL AND QUALITY ASSURANCE AUDITS  
+ 
+Raw data of the study a nd reports will undergo a thorough quality control check and 
+random quality assurance process for conformance to this protocol and all the governing 
+SOPs by auditors from the Clinical Quality Monitors and Quality Assurance department 
+of Veeda Clinical Resear ch Ltd. Final report will have  a statement for quality assurance 
+duly signed by Head or designated person of Quality Assurance department.  
+ 
+Bio analytical raw data and reports will undergo a thorough quality control check by the 
+Bioanalytical Quality Monit ors and random quality assurance process by the auditors 
+of Quality Assurance for conformance to this protocol and all applicable SOPs of Veeda 
+Clinical Research Ltd. India . 
+ 
+Statistical  raw data of the study and reports will undergo a thorough check by th e 
+Pharmacokinetic and Biostatistics personnel and random quality assurance process by 
+the Quality Assurance for conformance to this protocol and all applicable SOPs of 
+Veeda Clinical Research Ltd. India.  
+ 
+ Final report will have  a statement for quality ass urance duly signed by Head or 
+designated person of Quality Assurance department.
+
+--- Page 57 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 57 of 59  
+ 
+21.0 ETHICS  
+21.1 Independent / Institutional Ethics Committee  
+ 
+This protocol and corresponding informed consent Document (ICD) (containing 
+information about the study to be given to subjects) used to obtain written informed 
+consent of study subjects will be reviewed by IEC and subjects will not be enrolled into 
+the study until IEC approves the protocol and ICD along with CRF.  
+ 
+Study will be conducted as per the ICMR Guideline s for National Ethical Guidelines 
+for Biomedical and Health Research Involving Human Participants - 2017, New Drugs 
+and Clinical Trials Rules, 2019 , ICH -GCP Guidelines and in accordance with the 
+Declaration of Helsinki (Ethical Principles for Medical Resear ch Involving Human 
+Subjects, revised by the WMA General Assembly, Brazil, October 2013) . 
+ 
+21.2 Written Informed Consent  
+ 
+ Principal Investigator or designated study personnel will inform subjects (in English 
+and/or in a language best understood  by the subj ect) before initiation of clinical phase 
+of study by an oral presentation regarding the purpose, procedures to be carried out, 
+investigational products, potential hazards and rights of study subjects. Subjects will be 
+required to understand and sign the in form consent document prior to admission in the 
+first study  period and the signed inform consent document will be filed in the subject 
+specific  study file. Inform consent will be done under audio -video system. Photocopy 
+of signed inform consent document wi ll be given to subject.  
+ 
+21.3 Subject Participation Fee  
+  
+ Subjects will be paid an adequate (IEC approved) participation fee on account of their 
+participation in the study.  In case of withdrawal of a subject before completion of the 
+study, subjects will be paid a pro -rated participation depending upon the extent of 
+participation and any controversy pertaining to this will be forwarded to IEC and the 
+decision of IEC will be final as well as binding on both the subjects and Veeda Clinical 
+Research Ltd.  
+ 
+22.0 STUDY MONITORING  
+ 
+The sponsor or sponsor’s representative may monitor the conduct of the study. All the 
+study documents, including the subject’s medical records, source documents, drug 
+accountability records and study drugs will be made available for verification.
+
+--- Page 58 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 58 of 59  
+ 
+23.0 DATA HANDLING AND RECORD KEEPING  
+ 
+Clinical data of the study will be directly entered in the subject specific CRFs. 
+Computer -generated randomization schedule will also be treated as raw data. All raw 
+data and transcribed data forms comp iled by study personnel assisting in study will be 
+checked for completeness. Project  data will be in the custody of Principal Investigator 
+or Project Manager until transferred to archives.  
+ 
+Bioanalytical raw data of the project compiled by the study perso nnel assisting in the 
+study will be checked for completeness.  Analytical data generated through analytical 
+system will be transferred to Pharmacokinetic Biostatistics (PB) department for further 
+evaluation. Study  data of the project will be in the custody  of the Head, bioanalytical 
+research department until transferred to archives.  
+ 
+The report will be prepared as per ICH E3 guideline and final report (Clinical + Stat and 
+Bioanalytical; if any) will be complied as per eCTD guideline . 
+ 
+24.0 ARCHIVING  
+Study  raw data with a copy of this protocol, signed ICDs and the final report will be 
+archived up -to 15 years according to the ICH guideline for good clinical practice  or as 
+per Master Service Agreement with Sponsor, whichever is longer . 
+ 
+25.0 INSURANCE POLICY  
+Veeda  Clinical Research Ltd. has an insurance policy to cover the risks to subjects 
+and/or any other eventualities pertaining to study.  
+ 
+26.0 CONFIDENTIALITY OF DATA  
+ 
+ The monitor(s), the auditor(s), the IRB/IEC, and the regulatory authority(ies) will be 
+granted direct access to the subject’s original medical records for verification of clinical 
+trial procedures and/or data, without violating the confidentiality of the subject, to the 
+extent permitted by the applicable laws and regulations and that, by sign ing a written 
+informed consent form, the subject or the subject’s legally acceptable representative or 
+impartial witness is authorizing such access.  
+ 
+27.0 PUBLICATION POLICY  
+ 
+The results of the study including all obtained data will be the property of sponsor of 
+this study .  For any publication pertaining to the data or results of the study, a written 
+approval of the sponsor will be obtained prior to communicating for publication and the 
+manuscript will be sent for sponsor’s approval, if the sponsor ask s to do so.
+
+--- Page 59 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 59 of 59  
+ 
+28.0 REFERENCES  
+ 
+1. PRESCRIBING INFORMATION of ITAMIN K1 -phytonadione injection, 
+emulsion; , Revised 7/2021; Available at:  
+https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8808230 -2c44 -44c6 -
+8cab -8f29b6b34051  
+2. Product Specific Bioequivalence Recommendation on Phytonadione Injection; 
+[Recommended Oct 2011, Revised Sep 2012 ]; Available at:  
+https://www.accessdata.fda.gov/drugsatfda_docs/psg/Phytonadione_Inject_87954
+_87955_83722_RC09 -12.pdf  
+3. Guidance for Industry Bioequivalence S tudies with Pharmacokinetic Endpoints for 
+Drugs Submitted Under an ANDA Draft Guidance; December 2013; Accessed at: 
+https://www.fda.gov/media/87219/download  
+4. FDA Final Guidance for Industry, E6(R2) Good Clinical Practice: Integrated 
+Addendum to ICH E6(R1),  dated March 2018.  
+5. ICH Harmonised Guideline; Integrated Addendum To ICH E6 (R1): Guideline For 
+Good Clinical Practice E6(R2) Current Step 4 version dated 9 November 2016 . 
+6. Laszlo Tothfalusi and Laszlo Endrenyi, Sample Sizes for Designing Bioequivalence 
+Studies for Highly Variable Drugs, J Pharm Pharmaceut Sci (www.cspsCanada.org) 
+15(1) 73 - 84, 2012.  
+ 
+29.0 LIST OF ANNEXURE  
+ 
+  I Schematic representation of course of events  
+II List of Laboratory Parameters  
+III Dosing  Administration Procedure for Test and Reference Product
+
+--- Page 60 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 1 of 1 
+ 
+ANNEXURE I: SCHEMATIC REPRESENTATION OF COURSE OF EVENTS  
+ 
+The following time -and-events table illustrates the planned schedule of assessments:  
+ 
+ Screening  Period 
+01 Period 02, 
+03 & 04  Post-study safety 
+assessment  
+Review of 
+inclusion/exclusion criteria  X X - - 
+Demographic examination  X - - - 
+Clinical examination  X X X X$ 
+Blood sample for 
+Biochemistry  X - - X 
+Blood sample for 
+Haematology  X - - X 
+Coagulation test  X - X X 
+Dermatological 
+examination  - X X - 
+Blood sample for 
+Immunological 
+examination  X - - - 
+Urine analysis  X - - - 
+Urine sample for drugs of 
+abuse  - X X - 
+Urine Alcohol/Alcohol 
+breath test  - X X - 
+β-hCG pregnancy test 
+(only for female subjects)  - X X - 
+Electrocardiogram  X - - - 
+Chest X -Ray *  X - - - 
+Urine pregnancy test (only 
+for female subjects)  X - - - 
+Concomitant medications 
+Assessment  X X X - 
+Adverse Events monitoring  - X X X 
+$Clinical examination done on period 04 discharge will be considered  as post study 
+assessment.  
+* Chest X -Ray (PA view), taken within 6 months prior to dosing in first period of the 
+study for each volunteer will be considered for assessment.  
+ 
+Day -3= Day of admission; Day 0 = Day of dosing; Day -2, -1, 1, 2, 3  = Day of 
+housing; Day 4 = Day of discharge;
+
+--- Page 61 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 1 of 2 
+ 
+ANNEXURE II: LIST OF LABORATORY PARAMETERS  
+ANNEXURE II(A): LIST OF LABORATORY PARAMETERS FOR SCREENING  
+ 
+BLOOD GROUP & RH  
+HAEMATOLOGY  
+Haemoglobin  Eosinophils  
+Total Leukocyte Count (WBC)  Basophils  
+Neutrophils  Monocytes  
+Lymphocytes  Platelet Count  
+ 
+BIOCHEMICAL  
+SGOT (AST)  Serum Albumin  
+SGPT (ALT)  Serum Cholesterol  
+Alkaline Phosphatase (ALP)  Total Protein  
+Total Bilirubin  Serum Creatinine  
+Direct Bilirubin  Urea  
+Indirect Bilirubin  Serum Uric acid  
+Blood Sugar (Random)  Creatinine Clearance  
+IMMUNOLOGY PARAMETERS  
+HIV (1 & 2) antibodies  HbsAg (Hepatitis B surface antigen)  
+HCV antibodies  - 
+COAGULATION PARAMETERS  
+Prothrombin time (PT)  International Normalized Ratio  (INR)  
+Activated Partial Thromboplastin Time (APTT)  
+ 
+URINE ANALYSIS  
+COLOR  TRANSPERANCY  
+MICROSCOPIC EXAMINATION  
+MONILIA  RED BLOOD CELL  
+BACTERIA  LEUCOCYTE  
+EPITHELIAL CELL  CAST  
+CRYSTALS  - 
+COMBURE 10 GROUP OF TEST (STRIP)  
+SP.GRAVITY URINE  KETONE BODIES URINE  
+PH URINE  BILIRUBIN URINE  
+LEUCOCYTES  BLOOD URINE  
+PROTEIN URINE  UROBILINOGEN  
+GLUCOSE URINE  NITRITE  
+URINE PREGNANCY TEST (FOR FEMALE)  
+Note: Normal & acceptable range for above listed parameter will be considered  as per applicable in -
+house SOP or laboratory manual of applicable laboratory.
+
+--- Page 62 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 2 of 2 
+ 
+ANNEXURE II  (B): LABORATORY PARAMETERS ON ADMISSION DAY  IN 
+EACH PERIOD  
+Serum β -hCG (For Females)  
+ 
+Note: Normal & Acceptable range for above listed parameter will be considered  as 
+per applicable in -house SOP or laboratory manual for applicable laboratory.  
+ 
+ANNEXURE II ( C): SAFETY ASSESSMENT ON ADMISSION DAY OF 
+PERIOD 02, 03 & 04  
+COAGULATION PARAMETERS  
+Prothrombin time (PT)  International Normalized Ratio  (INR)  
+Activated Partial Thromboplastin Time (APTT)  
+ANNEXURE II  (D): LIST OF LABORATORY PARAMETERS FOR POST 
+STUDY SAFETY ASSESMENT  
+HAEMATOLOGY  
+Haemoglobin  Eosinophils  
+Total Leukocyte Count (WBC)  Basophils  
+Neutrophils  Monocytes  
+Lymphocytes  Platelet Count  
+COAGULATION PARAMETERS  
+Prothrombin time (PT)  Prothrombin time (PT)  
+Activated Partial Thromboplastin Time (APTT)  
+ 
+BIOCHEMICAL  
+SGOT (AST)  Serum Creatinine  
+SGPT (ALT)  Urea  
+Direct Bilirubin  Indirect Bilirubin  
+Total Bilirubin  - 
+Note: Normal & acceptable range for above listed parameter will be considered as per 
+applicable in -house SOP or laboratory manual of applicable laboratory.
+
+--- Page 63 ---
+Veeda Clinical Research Ltd.  Project No.:  
+Protocol for bioequivalence (fasting) study of Phytonadione Injectable Emulsion, 
+USP 1 0 mg/ mL  (1 mL)  22-VIN-0195  
+ 
+Confidential  
+ Page 1 of 1 
+ 
+ANNEXURE III Dosing Administration procedure for Test  and Reference product  
+ 
+1. Take vial/ ampule  of dispensed investigational product as per randomization.  
+2. Take syringe, connect tightly to each other for syringe filling , While syringe filling 
+lower gauge needle will be used and then it will be replaced with 27 G. x ½” needle  and 
+adjust the volume of exactly 1mL  after replacement of needle . 
+3. Fill up the investigational product in syringe from single vial/ampule of Investigational 
+product prior to scheduled dosing time by dosing personal or pharmacist. If foaming or 
+bubble is visualized in filled syringe, try to dissolved it but if it is not possible, 
+immediately prepare another dose and keep the previous vial/ampule and filled syringe 
+needle aside. Set the content taken in syringe as per dosing requirement.  
+4. Inject ion should be inspected visually for particulate matter and discoloration prior to 
+administration. If particulate matter and or discoloration is/are seen, then make fresh 
+dose for the subject/subjects.  
+5. Mark the site of injection.  
+6. Clean the site of injectio n with surgical spirit. Let it dry (do not fan or blow on it to dry 
+it faster because this may contaminate the site of injection) . 
+7. Take a big pinch of skin between thumb and finger and hold it.  
+8. Insert the needle at a pproximately  45-degree angle into the subcutaneous tissue  of pinch 
+skin. 
+9. Pull back (aspirate) the plunger to confirm that the needle is not in a blood vessel by 
+observing for blood return.  
+10. If blood is aspirated in the syringe, discontinue the injection and start the procedure at 
+other site at least 1 inch away from the previous site.  
+11. If no blood aspirates in the syringe, slowly inject the drug in the subcutaneous tissue.  
+Do not rub the skin to minimize bruising, after completion of the injection.  
+12. Administration of Investigational products will be done in established aseptic condition.  
+Note: A separate dosing procedure manual may be prepared before start of the 
+study.
